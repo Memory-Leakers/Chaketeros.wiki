@@ -1,6 +1,6 @@
 # Welcome to the Chaketeros wiki!
 
-![Bomberman main title](https://github.com/AdriaSeSa/Chaketeros/blob/main/Mega_Bomberma.jpg)
+![Bomberman main title](https://raw.githubusercontent.com/AdriaSeSa/Chaketeros/main/MainTitleScreen.jpg)
 
 
 
