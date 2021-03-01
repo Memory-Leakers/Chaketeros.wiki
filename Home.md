@@ -1,7 +1,19 @@
-# Welcome to the Chaketeros wiki!
+# Chaketeros Project 1: Mega Bomberman
 
-![Bomberman main title](https://raw.githubusercontent.com/AdriaSeSa/Chaketeros/main/MainTitleScreen.jpg)
+# Team Photo
 
+# Mega Bomberman
 
+Mega Bomberman is an Action and Maze game developed by Westone. It was originally named Bomberman'94, developed by Hudson Soft for the PC-Engine in 1993, but got re-developed in 1994 for the Sega Mega Drive/Genesis. It is recognized as one of the most iconic games of the Bomberman saga.
 
-![Sprite Sheet of Bomberman](https://www.spriters-resource.com/resources/sheets/8/7943.png?updated=1559837114)
+In the game, the player is placed on different stages where he must destroy two or more pillars to advance. To do so, you have to use bombs to overcome several enemies and obstacles, and get to your objective. But watch out! The bombs can hurt you, as well as the enemies. There are multiple power-ups as well that you can use to change the game rules, but you mut be lucky to get them. After three or more stages, you get to fight the area Boss, a different and more strong enemy that will test your skills at their peak.
+
+# Team Members
+## Zhida Chen
+Github: https://github.com/Xidashuaige
+## Robert Recordà
+Github: https://github.com/MrIllas
+## Pol Rius
+Github: https://github.com/Loproxi
+## Adrià Sellarés
+Github: https://github.com/AdriaSeSa
