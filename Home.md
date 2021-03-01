@@ -12,11 +12,26 @@ In the game, the player is placed on different stages where he must destroy two 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameImage.jpg)
 
 # Team Members
-## Zhida Chen
-Github: https://github.com/Xidashuaige
-## Robert Recordà
-Github: https://github.com/MrIllas
-## Pol Rius
-Github: https://github.com/Loproxi
-## Adrià Sellarés
-Github: https://github.com/AdriaSeSa
+**Zhida Chen**
+
+* Github: [Xidashuaige](https://github.com/Xidashuaige)
+
+**Robert Recordà**
+
+* Github: [MrIllas](https://github.com/MrIllas)
+
+**Pol Rius**
+
+* Github: [Loproxi](https://github.com/Loproxi)
+
+**Adrià Sellarés**
+
+* Github: [AdriaSeSa](https://github.com/AdriaSeSa)
+
+# Index
+
+* [General analysis](https://github.com/AdriaSeSa/Chaketeros/wiki/General-analysis)
+* [Design](https://github.com/AdriaSeSa/Chaketeros/wiki/Design)
+* [UI](https://github.com/AdriaSeSa/Chaketeros/wiki/UI)
+* [Audio](https://github.com/AdriaSeSa/Chaketeros/wiki/Audio)
+* [Art](https://github.com/AdriaSeSa/Chaketeros/wiki/Art)
