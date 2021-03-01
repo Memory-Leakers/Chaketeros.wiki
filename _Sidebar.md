@@ -2,4 +2,5 @@
 # [General analysis](https://github.com/AdriaSeSa/Chaketeros/wiki/General-analysis)
 # [Design](https://github.com/AdriaSeSa/Chaketeros/wiki/Design)
 # [UI](https://github.com/AdriaSeSa/Chaketeros/wiki/UI)
+# [Audio](https://github.com/AdriaSeSa/Chaketeros/wiki/Audio)
 # [Art](https://github.com/AdriaSeSa/Chaketeros/wiki/Art)
