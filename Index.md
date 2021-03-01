@@ -1,0 +1,5 @@
+# [Home](https://github.com/AdriaSeSa/Chaketeros/wiki)
+# [General analysis](https://github.com/AdriaSeSa/Chaketeros/wiki/General-analysis)
+# [Design](https://github.com/AdriaSeSa/Chaketeros/wiki/Design)
+# [UI](https://github.com/AdriaSeSa/Chaketeros/wiki/UI)
+# [Art](https://github.com/AdriaSeSa/Chaketeros/wiki/Art)
