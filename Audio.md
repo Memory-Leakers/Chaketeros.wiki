@@ -88,7 +88,7 @@ These are special sounds that appear on specific scenarios. They are not self-ex
 Click [here](https://github.com/AdriaSeSa/Chaketeros/tree/main/Audio/SFX/Boss%20Battle%20Sounds) to see the entire Boss Battle Sounds folder.
 
 This scenario includes the _Step_ sound from the ***Select Area Sounds*** folder.
-* [Box falling](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/Boss%20Battle%20Sounds/BB_BoxDroppingSound.wav)
+* [Box Falling](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/Boss%20Battle%20Sounds/BB_BoxDroppingSound.wav)
 * [Boss Death](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/Boss%20Battle%20Sounds/BB_BossDeath.wav)
 * [Energy Monkey](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/Boss%20Battle%20Sounds/BB_EnergyMonkeySound.wav)
 * [Monkey Crashing](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/Boss%20Battle%20Sounds/BB_MonkeyCrashingSound.wav)
