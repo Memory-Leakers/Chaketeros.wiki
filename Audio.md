@@ -1,5 +1,8 @@
 # TODO: SFX cajas cayendo // MÚSICA GAME OVER
 
+- [Game Music](#game-music)
+
+
 # Game Music
 
 Here's the [folder](https://github.com/AdriaSeSa/Chaketeros/tree/main/Audio/Music) with all the game music.
