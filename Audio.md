@@ -2,11 +2,11 @@
 
 - [Game Music](#game-music)
 - [SFX - List of effects](#sfx---list-of-effects)
-   * [General Sounds](##general-sounds)
-   * [Intro Sounds](##intro-sounds)
-   * [General Sounds](##general-sounds)
-   * [In Game Sounds](##in-game-sounds)
-   * [Boss Battle Sounds](##boss-battle-sounds)
+   * [General Sounds](#general-sounds)
+   * [Intro Sounds](#intro-sounds)
+   * [General Sounds](#general-sounds)
+   * [In Game Sounds](#in-game-sounds)
+   * [Boss Battle Sounds](#boss-battle-sounds)
 
 # Game Music
 
