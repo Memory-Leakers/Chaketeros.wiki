@@ -1,2 +1,1 @@
-Welcome to the Chaketeros wiki!
-
+#Page Content
