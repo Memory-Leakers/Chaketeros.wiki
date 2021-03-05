@@ -1,4 +1,3 @@
-# TODO: SFX cajas cayendo // MÚSICA GAME OVER
 
 - [Game Music](#game-music)
 
@@ -16,6 +15,7 @@ Notice you can't preview the files, therefor you must download them to listen.
 |Select Stage  | [Stage Select Theme](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/Music/StageSelect.ogg) |    ![selectstage](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectStage_Screenshot.bmp)         |
 | In-Game (Stage 1, 2, 3) | [Jumming Jungle](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/Music/Area1_Jumming_Jungle.ogg) | ![ingame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/InGame_Screenshot.bmp)      |
 | Boss Battle  | [Banana Boss Music](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/Music/BossTheme.ogg) |     ![bossbattle](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/BossBattle_Screenshot.bmp)     |
+| Game Over | [Game Over Music](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/Music/GameOverMusic.wav) |     ![gameover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)            |
 
 # SFX - List of effects
 
@@ -88,7 +88,7 @@ These are special sounds that appear on specific scenarios. They are not self-ex
 Click [here](https://github.com/AdriaSeSa/Chaketeros/tree/main/Audio/SFX/Boss%20Battle%20Sounds) to see the entire Boss Battle Sounds folder.
 
 This scenario includes the _Step_ sound from the ***Select Area Sounds*** folder.
-
+* [Box falling](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/Boss%20Battle%20Sounds/BB_BoxDroppingSound.wav)
 * [Boss Death](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/Boss%20Battle%20Sounds/BB_BossDeath.wav)
 * [Energy Monkey](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/Boss%20Battle%20Sounds/BB_EnergyMonkeySound.wav)
 * [Monkey Crashing](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/Boss%20Battle%20Sounds/BB_MonkeyCrashingSound.wav)
