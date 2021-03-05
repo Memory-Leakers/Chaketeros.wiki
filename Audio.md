@@ -4,7 +4,7 @@
 - [SFX - List of effects](#sfx---list-of-effects)
    * [General Sounds](#general-sounds)
    * [Intro Sounds](#intro-sounds)
-   * [General Sounds](#general-sounds)
+   * [Menu Sounds](#menu-sounds)
    * [In Game Sounds](#in-game-sounds)
    * [Boss Battle Sounds](#boss-battle-sounds)
 
