@@ -6,7 +6,7 @@
 
 ![Mega Bomberman screenshot](https://www.retrogamer.net/wp-content/uploads/2013/10/megabomberman.gif)
 
-
+_Mega Bomberman screenshot_
 
 
 
