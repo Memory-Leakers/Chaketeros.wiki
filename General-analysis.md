@@ -32,4 +32,4 @@ _Front cover of Atomic Punk_
 
 * CPU: The main processor is a 16/32-bit [Motorola 68000 CPU](https://en.wikipedia.org/wiki/Motorola_68000) 7.6 MHz. For checking the sound they've used an 8-bit [Zilog Z80 processor](https://en.wikipedia.org/wiki/Zilog_Z80).  
 * RAM: The memory had 136kB of Random access memory: 64kB of [RAM](https://en.wikipedia.org/wiki/Random-access_memory) were from RAM,64kB of [video RAM](https://en.wikipedia.org/wiki/Video_RAM_(dual-ported_DRAM)) and 8kB of audio RAM.
-
+* GPU: [The Graphic Processing Unit(GPU)](https://en.wikipedia.org/wiki/Graphics_processing_unit) used in Sega mega drive is [SEGA 315-5313 VDP(Yamaha YM7101)](https://segaretro.org/Sega_Mega_Drive/Technical_specifications). It also had an Integrated circuit: Sega-Yamaha IC6 (with sound chips).
