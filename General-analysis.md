@@ -42,6 +42,8 @@ _Front cover of Atomic Punk_
 
 # History:
 
-**Bomberman 94'**, also known as Mega Bomberman  was originally released for the PC-Engine on december 10 of 1993 in Japan , and developed by Hudson Soft. One year later was re-developed by [westone](https://en.wikipedia.org/wiki/Westone_Bit_Entertainment) and re-published by Sega as **Mega Bomberman** on the Sega Mega Drive, this new version had a few differences with the original, for example different music and more options on the multiplayer. A few years later, at 2006 The PC Engine Bomberman 94' was launched in japan through Wii's online shop.   
+**Bomberman 94'**, also known as Mega Bomberman  was originally released for the PC-Engine on december 10 of 1993 in Japan ,developed by Hudson Soft, directed by Yoshiyuki Kawaguchi, designed by Shinichi Nakamoto and composed by [Jin Chikuma](https://en.wikipedia.org/wiki/Jun_Chikuma). One year later was re-developed by [westone](https://en.wikipedia.org/wiki/Westone_Bit_Entertainment) and re-published by Sega as **Mega Bomberman** on the Sega Mega Drive, this new version had a few differences with the original, for example different music and more options on the multiplayer. A few years later, at 2006 The PC Engine Bomberman 94' was launched in japan through Wii's online shop.   
 On 2009 Bomberman 94' was released in japan on PS3,PSP.It wasn't Until 2009 that another bomberman was realeased outside Japan and it was the one before Bomberman 94', Bomberman93'.
  Since then they didn't stop making remakes for the new generation of consoles for example on 2017 a bomberman was launched for WiiU. 
+
+![Mega Bomb](https://upload.wikimedia.org/wikipedia/en/c/c7/Mega_Bomberman.jpg)
