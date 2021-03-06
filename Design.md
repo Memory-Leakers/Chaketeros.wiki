@@ -1,15 +1,22 @@
 # Page Content
 - [Player](#player)
+   * [Bomb](#bomb)
+
+- [Power Up](#Power-Up)
+   * [Power-Up](#power-op)
+
 - [Enemic](#enemic)
+
+
 - [Boss](#Boss)
 
 # Player
 
-## Bomba
+## Bomb
 
 
 
-# Power Up
+# Power-Up
 
 ## Item
 
