@@ -30,6 +30,16 @@ _Front cover of Atomic Punk_
 # Technical Profile
 
 
-* CPU: The main processor is a 16/32-bit [Motorola 68000 CPU](https://en.wikipedia.org/wiki/Motorola_68000) 7.6 MHz. For checking the sound they've used an 8-bit [Zilog Z80 processor](https://en.wikipedia.org/wiki/Zilog_Z80).  
+* CPU: The main processor is a 16/32-bit [Motorola 68000 CPU](https://en.wikipedia.org/wiki/Motorola_68000) 7.6 MHz. For checking the sound they've used an 8-bit [Zilog Z80 processor](https://en.wikipedia.org/wiki/Zilog_Z80). 
+ 
 * RAM: The memory had 136kB of Random access memory: 64kB of [RAM](https://en.wikipedia.org/wiki/Random-access_memory) were from RAM,64kB of [video RAM](https://en.wikipedia.org/wiki/Video_RAM_(dual-ported_DRAM)) and 8kB of audio RAM.
+
 * GPU: [The Graphic Processing Unit(GPU)](https://en.wikipedia.org/wiki/Graphics_processing_unit) used in Sega mega drive is [SEGA 315-5313 VDP(Yamaha YM7101)](https://segaretro.org/Sega_Mega_Drive/Technical_specifications). It also had an Integrated circuit: Sega-Yamaha IC6 (with sound chips).
+
+* Resolution:Sega mega drive used three types of resolutions 320x224px in [NTSC regions](https://en.wikipedia.org/wiki/NTSC)(North America), 320x240px in [PAL regions](https://en.wikipedia.org/wiki/PAL_region)(Most of Asia,Africa,Europe,South America,Oceania) not many games used that  resolution because they weren't able to make it work , that's one of the reasons, why games like Mega Bomberman were played at 256x224. The console provide a 512 color palette.
+
+* FPS: Sega mega drive usually ran Mega Bomberman at 60fps.
+
+# History:
+
+**Bomberman 94'**, also known as Mega Bomberman  was originally released for the PC-Engine on december 10 of 1993 in Japan , and developed by Hudson Soft. One year later was reveloped by [westone](https://en.wikipedia.org/wiki/Westone_Bit_Entertainment)and re-published by Sega as **Mega Bomberman** on the Sega Mega Drive. A few years later was released 
