@@ -14,13 +14,13 @@ Making a brief reminder of the past of maze-style videogames, this type of games
 # Similar Games
 Bomberman is a very unique saga and that's one of the main reasons of why is difficult to choose a game that resembles bomberman.  If pacman wouldn't have succeeded, maze genre games hadn't been what they are.That's why some people think that Hudson Soft was  influenced by [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man) , However,the only games that are akin to bomberman are the ones from the same saga.
 
-* Bomberman is a action,maze-based videogame developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases). This game is the first game in the bomberman saga. The story of this game is about a robot who works in a underground bomb factory ,he had been put to work by evil forces. There's a rumor that says that if you escape the underground factory and make it to the surface you could become a human. 
+* **Bomberman** is a action,maze-based videogame developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases). This game is the first game in the bomberman saga. The story of this game is about a robot who works in a underground bomb factory ,he had been put to work by evil forces. There's a rumor that says that if you escape the underground factory and make it to the surface you could become a human. 
 
 ![Bomberman](https://static.wikia.nocookie.net/bomberman/images/2/24/Bomberman_NES_US_Box.jpg/revision/latest?cb=20160604203540)
 
 _Front cover of Bomberman_
 
-* Atomic Punk is an action puzzle game developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases) the player gets to control Bomberman as well as his son called Atomic Punk. The story is about Atomica, Bomberman's world, has been invaded by thieves. And the only ones who can save Atomica are Atomic Punk and Bomberman.
+* **Atomic Punk** is an action puzzle game developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases) the player gets to control Bomberman as well as his son called Atomic Punk. The story is about Atomica, Bomberman's world, has been invaded by thieves. And the only ones who can save Atomica are Atomic Punk and Bomberman.
 
 
 ![Atomic Punk](https://static.wikia.nocookie.net/bomberman/images/2/20/Bomber_Boy_Art.jpg/revision/latest?cb=20120701032902)
@@ -30,15 +30,15 @@ _Front cover of Atomic Punk_
 # Technical Profile
 
 
-* CPU: The main processor is a 16/32-bit [Motorola 68000 CPU](https://en.wikipedia.org/wiki/Motorola_68000) 7.6 MHz. For checking the sound they've used an 8-bit [Zilog Z80 processor](https://en.wikipedia.org/wiki/Zilog_Z80). 
+* **CPU:** The main processor is a 16/32-bit [Motorola 68000 CPU](https://en.wikipedia.org/wiki/Motorola_68000) 7.6 MHz. For checking the sound they've used an 8-bit [Zilog Z80 processor](https://en.wikipedia.org/wiki/Zilog_Z80). 
  
-* RAM: The memory had 136kB of Random access memory: 64kB of [RAM](https://en.wikipedia.org/wiki/Random-access_memory) were from RAM,64kB of [video RAM](https://en.wikipedia.org/wiki/Video_RAM_(dual-ported_DRAM)) and 8kB of audio RAM.
+* **RAM:** The memory had 136kB of Random access memory: 64kB of [RAM](https://en.wikipedia.org/wiki/Random-access_memory) were from RAM,64kB of [video RAM](https://en.wikipedia.org/wiki/Video_RAM_(dual-ported_DRAM)) and 8kB of audio RAM.
 
-* GPU: [The Graphic Processing Unit(GPU)](https://en.wikipedia.org/wiki/Graphics_processing_unit) used in Sega mega drive is [SEGA 315-5313 VDP(Yamaha YM7101)](https://segaretro.org/Sega_Mega_Drive/Technical_specifications). It also had an Integrated circuit: Sega-Yamaha IC6 (with sound chips).
+* **GPU:** [The Graphic Processing Unit(GPU)](https://en.wikipedia.org/wiki/Graphics_processing_unit) used in Sega mega drive is [SEGA 315-5313 VDP(Yamaha YM7101)](https://segaretro.org/Sega_Mega_Drive/Technical_specifications). It also had an Integrated circuit: Sega-Yamaha IC6 (with sound chips).
 
-* Resolution:Sega mega drive used three types of resolutions 320x224px in [NTSC regions](https://en.wikipedia.org/wiki/NTSC)(North America), 320x240px in [PAL regions](https://en.wikipedia.org/wiki/PAL_region)(Most of Asia,Africa,Europe,South America,Oceania) not many games used that  resolution because they weren't able to make it work , that's one of the reasons, why games like Mega Bomberman were played at 256x224. The console provide a 512 color palette.
+* **Resolution:** Sega mega drive used three types of resolutions 320x224px in [NTSC regions](https://en.wikipedia.org/wiki/NTSC)(North America), 320x240px in [PAL regions](https://en.wikipedia.org/wiki/PAL_region)(Most of Asia,Africa,Europe,South America,Oceania) not many games used that  resolution because they weren't able to make it work , that's one of the reasons, why games like Mega Bomberman were played at 256x224. The console provide a 512 color palette.
 
-* FPS: Sega mega drive usually ran Mega Bomberman at 60fps.
+* **FPS:** Sega mega drive usually ran Mega Bomberman at 60fps.
 
 # History:
 
