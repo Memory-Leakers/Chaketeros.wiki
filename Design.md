@@ -24,12 +24,13 @@
 
 ## Louie
 
-| Sprite |      |      |
-| :----: | :--: | :--: |
-|        |      |      |
-|        |      |      |
-|        |      |      |
-|        |      |      |
+|                            Sprite                            | Hability |
+| :----------------------------------------------------------: | :------: |
+| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue |          |
+| ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |          |
+| ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |          |
+| ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          |
+| ![Yellow](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(yellow).png)<br />Yellow |          |
 
 
 
