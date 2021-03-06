@@ -16,4 +16,4 @@ Making a brief reminder of the past of maze-style videogames, this type of games
 Atomic Punk is an action puzzle game developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases) the player gets to control Bomberman as well as his son called Atomic Punk. The story is about Atomica, Bomberman's world, has been invaded by thieves. And the only ones who can save Atomica are Atomic Punk and Bomberman.
 
 
-![Atomic Punk](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmvKBQQxtBWM&psig=AOvVaw1fT59Qh2nR3I6RrlkLznw1&ust=1615143440902000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKiKjKusnO8CFQAAAAAdAAAAABAO)
+![Atomic Punk](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.juegossd.com%2Fgame%2Fatomic-punk&psig=AOvVaw1fT59Qh2nR3I6RrlkLznw1&ust=1615143440902000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKiKjKusnO8CFQAAAAAdAAAAABAU)
