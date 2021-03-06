@@ -29,4 +29,7 @@ _Front cover of Atomic Punk_
 
 # Technical Profile
 
+## Hardware Used:
+* CPU: The main processor is a 16/32-bit [Motorola 68000 CPU](https://en.wikipedia.org/wiki/Motorola_68000) 7.6 MHz. For checking the sound they've used an 8-bit Zilog Z80 processor.  
+
 
