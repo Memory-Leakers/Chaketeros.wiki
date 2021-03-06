@@ -1,11 +1,17 @@
 # Page Content
 - [Player](#player)
-   * [Bomb](#bomb)
-
-- [Power Up](#Power-Up)
-   * [Power-Up](#power-up)
+  
+* [Bomb](#bomb)
+  
+- [Enviroument](#enviroument)
+  
+- [Power Up](#power-up)
+   * [Item](#item)
+   * [Louies](#louies)
 
 - [Enemic](#enemic)
+   * [Minions](#mions)
+   * [Boss](#Boss)
 
 
 - [Boss](#Boss)
@@ -13,6 +19,15 @@
 # Player
 
 ## Bomb
+
+# Enviroument
+
+|                            Sprite                            | Destructible | Description |
+| :----------------------------------------------------------: | :----------: | :---------: |
+| ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      |             |
+| ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      |             |
+| ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      |             |
+| ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      |             |
 
 
 
@@ -39,17 +54,22 @@
 | ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          |
 | ![Yellow](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(yellow).png)<br />Yellow |          |
 
-
-
 # Enemic
 
-|                            Sprite                            | Life |  Score  | Speed  | Special |
-| :----------------------------------------------------------: | :--: | :-----: | :----: | :-----: |
-|                 ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka                  |  1   |   100   | Medium |         |
-|                    ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail                     |  1   |   100   |  Slow  |         |
-|                    ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse                     |  1   |   200   |  Fast  |         |
-| ![Core Mecha Walker (Mover)](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Core Mecha Walker (Mover) |  1   | 400/500 | Medium |         |
-|                                                              |      |         |        |         |
+## Minions
 
+|                            Sprite                            | Life | Score | Speed  | Special |
+| :----------------------------------------------------------: | :--: | :---: | :----: | :-----: |
+| ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka |  1   |  100  | Medium |         |
+| ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |         |
+| ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |         |
+| ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Core Mecha Walker (Mover) |  1   |  400  | Medium |         |
+| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Core Mecha Walker (Mover) |  1   |  500  | Medium |         |
 
-# Boss
+## Boss
+
+|                            Sprite                            | Life | Score | Speed  | Special |
+| :----------------------------------------------------------: | :--: | :---: | :----: | :-----: |
+| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   | Medium |         |
+| ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher.png)<br />Bananacher |  8   |   0   | Medium |         |
+
