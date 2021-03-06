@@ -3,7 +3,7 @@
    * [Bomb](#bomb)
 
 - [Power Up](#Power-Up)
-   * [Power-Up](#power-op)
+   * [Power-Up](#power-up)
 
 - [Enemic](#enemic)
 
