@@ -12,7 +12,8 @@ _Mega Bomberman screenshot_
 Making a brief reminder of the past of maze-style videogames, this type of games began in 1959 with [Mouse in the Maze ](https://en.wikipedia.org/wiki/Early_history_of_video_games#Interactive_visual_games). This genre stood out in the earlies 80's after the realease of [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man), and many years after with the Bomberman saga.
 
 # Similar Games
-Bomberman is a very unique saga and that's one of the main reasons of why is difficult to choose a game that resembles bomberman. On the other hand, Hudson Soft was a little bit influenced by [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man) , if pacman wouldn't have succeeded, maze genre games hadn't been what they are. However,the only games that are akin to bomberman are the ones from the same saga.
 
-Bomber King is an action puzzle
-![Robowarrior](https://oldgameshelf.com/roms/nes/robo-warrior/images/upload-robo-warrior-1576587375955.jpeg)
+Atomic Punk is an action puzzle game developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases) the player gets to control Bomberman as well as his son called Atomic Punk. The story is about Atomica, Bomberman's world, has been invaded by thieves. And the only ones who can save Atomica are Atomic Punk and Bomberman.
+
+
+![Atomic Punk](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmvKBQQxtBWM&psig=AOvVaw1fT59Qh2nR3I6RrlkLznw1&ust=1615143440902000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKiKjKusnO8CFQAAAAAdAAAAABAO)
