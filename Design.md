@@ -37,7 +37,7 @@
 
 |                            Sprite                            | Life |  Score  | Speed  | Special |
 | :----------------------------------------------------------: | :--: | :-----: | :----: | :-----: |
-|                 ![Pokapoka]()<br />Pokapoka                  |  1   |   100   | Medium |         |
+|                 ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka                  |  1   |   100   | Medium |         |
 |                    ![Snail]()<br />Snail                     |  1   |   100   |  Slow  |         |
 |                    ![Mouse]()<br />Mouse                     |  1   |   200   |  Fast  |         |
 | ![Core Mecha Walker (Mover)]()<br />Core Mecha Walker (Mover) |  1   | 400/500 | Medium |         |
