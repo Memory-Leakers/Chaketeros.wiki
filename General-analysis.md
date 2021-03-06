@@ -15,4 +15,4 @@ Making a brief reminder of the past of maze-style videogames, this type of games
 Bomberman is a very unique saga and that's one of the main reasons of why is difficult to choose a game that resembles bomberman. On the other hand, Hudson Soft was a little bit influenced by [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man) , if pacman wouldn't have succeeded, maze genre games hadn't been what they are. However,the only games that are akin to bomberman are the ones from the same saga.
 
 Bomber King is an action puzzle
-![Robowarrior](https://www.google.com/url?sa=i&url=https%3A%2F%2Foldgameshelf.com%2Frobo-warrior-845.html%3Flang%3Des&psig=AOvVaw29T3J_fJ05gQVSYUxxTvmz&ust=1615141898306000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKDGvsumnO8CFQAAAAAdAAAAABAE)
+![Robowarrior](https://oldgameshelf.com/roms/nes/robo-warrior/images/upload-robo-warrior-1576587375955.jpeg)
