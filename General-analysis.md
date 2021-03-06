@@ -34,10 +34,11 @@ _Front cover of Atomic Punk_
 
 
 * **CPU:** The main processor is a 16/32-bit [Motorola 68000 CPU](https://en.wikipedia.org/wiki/Motorola_68000) 7.6 MHz. For checking the sound they've used an 8-bit [Zilog Z80 processor](https://en.wikipedia.org/wiki/Zilog_Z80). 
- 
+ ![Motorola 68000](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/XC68000.agr.jpg/1024px-XC68000.agr.jpg)
 * **RAM:** The memory had 136kB of Random access memory: 64kB of [RAM](https://en.wikipedia.org/wiki/Random-access_memory) were from RAM,64kB of [video RAM](https://en.wikipedia.org/wiki/Video_RAM_(dual-ported_DRAM)) and 8kB of audio RAM.
 
 * **GPU:** [The Graphic Processing Unit(GPU)](https://en.wikipedia.org/wiki/Graphics_processing_unit) used in Sega mega drive is [SEGA 315-5313 VDP(Yamaha YM7101)](https://segaretro.org/Sega_Mega_Drive/Technical_specifications). It also had an Integrated circuit: Sega-Yamaha IC6 (with sound chips).
+![GPU](https://wiki.megadrive.org/images/2/2b/315-5313_pinout.png)
 
 * **Resolution:** Sega mega drive used three types of resolutions 320x224px in [NTSC regions](https://en.wikipedia.org/wiki/NTSC)(North America), 320x240px in [PAL regions](https://en.wikipedia.org/wiki/PAL_region)(Most of Asia,Africa,Europe,South America,Oceania) not many games used that  resolution because they weren't able to make it work , that's one of the reasons, why games like Mega Bomberman were played at 256x224. The console provide a 512 color palette.
 
