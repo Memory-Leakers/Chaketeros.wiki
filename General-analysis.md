@@ -18,9 +18,15 @@ Bomberman is a very unique saga and that's one of the main reasons of why is dif
 
 ![Bomberman](https://static.wikia.nocookie.net/bomberman/images/2/24/Bomberman_NES_US_Box.jpg/revision/latest?cb=20160604203540)
 
+_Front cover of Bomberman_
+
 * Atomic Punk is an action puzzle game developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases) the player gets to control Bomberman as well as his son called Atomic Punk. The story is about Atomica, Bomberman's world, has been invaded by thieves. And the only ones who can save Atomica are Atomic Punk and Bomberman.
 
 
 ![Atomic Punk](https://static.wikia.nocookie.net/bomberman/images/2/20/Bomber_Boy_Art.jpg/revision/latest?cb=20120701032902)
 
+_Front cover of Atomic Punk_
+
 # Technical Profile
+
+
