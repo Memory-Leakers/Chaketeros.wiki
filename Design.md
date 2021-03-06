@@ -1,7 +1,8 @@
 # Page Content
 - [Player](#player)
 - [Enemic](#enemic)
-- [Bosss](#Boss)
+- [Boss](#Boss)
+
 # Player
 
 # Enemic
