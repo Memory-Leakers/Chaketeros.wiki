@@ -14,11 +14,11 @@ Making a brief reminder of the past of maze-style videogames, this type of games
 # Similar Games
 Bomberman is a very unique saga and that's one of the main reasons of why is difficult to choose a game that resembles bomberman. On the other hand, Hudson Soft was a little bit influenced by [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man) , if pacman wouldn't have succeeded, maze genre games hadn't been what they are. However,the only games that are akin to bomberman are the ones from the same saga.
 
-Bomberman is a action,maze-based videogame developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases). This game is the first game in the bomberman saga. The story of this game is about a robot who works in a underground bomb factory ,he had been put to work by evil forces. There's a rumor that says that if you escape the underground factory and make it to the surface you could become a human. 
+* Bomberman is a action,maze-based videogame developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases). This game is the first game in the bomberman saga. The story of this game is about a robot who works in a underground bomb factory ,he had been put to work by evil forces. There's a rumor that says that if you escape the underground factory and make it to the surface you could become a human. 
 
 ![Bomberman](https://static.wikia.nocookie.net/bomberman/images/2/24/Bomberman_NES_US_Box.jpg/revision/latest?cb=20160604203540)
 
-Atomic Punk is an action puzzle game developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases) the player gets to control Bomberman as well as his son called Atomic Punk. The story is about Atomica, Bomberman's world, has been invaded by thieves. And the only ones who can save Atomica are Atomic Punk and Bomberman.
+* Atomic Punk is an action puzzle game developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases) the player gets to control Bomberman as well as his son called Atomic Punk. The story is about Atomica, Bomberman's world, has been invaded by thieves. And the only ones who can save Atomica are Atomic Punk and Bomberman.
 
 
 ![Atomic Punk](https://static.wikia.nocookie.net/bomberman/images/2/20/Bomber_Boy_Art.jpg/revision/latest?cb=20120701032902)
