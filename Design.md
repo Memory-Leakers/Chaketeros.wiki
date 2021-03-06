@@ -15,10 +15,10 @@
 
 |        Sprite         | Description |
 | :-------------------: | :---------: |
-|  ![Bomb]()<br />Bomb  |             |
-| ![Flame]()<br />Flame |             |
-|  ![Kick]()<br />Kick  |             |
-|  ![Vest]()<br />Vest  |             |
+|  ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb   |             |
+|  ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame  |             |
+|  ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick     |             |
+|  ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest    |             |
 
 
 
@@ -38,9 +38,9 @@
 |                            Sprite                            | Life |  Score  | Speed  | Special |
 | :----------------------------------------------------------: | :--: | :-----: | :----: | :-----: |
 |                 ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka                  |  1   |   100   | Medium |         |
-|                    ![Snail]()<br />Snail                     |  1   |   100   |  Slow  |         |
-|                    ![Mouse]()<br />Mouse                     |  1   |   200   |  Fast  |         |
-| ![Core Mecha Walker (Mover)]()<br />Core Mecha Walker (Mover) |  1   | 400/500 | Medium |         |
+|                    ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail                     |  1   |   100   |  Slow  |         |
+|                    ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse                     |  1   |   200   |  Fast  |         |
+| ![Core Mecha Walker (Mover)](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Core Mecha Walker (Mover) |  1   | 400/500 | Medium |         |
 |                                                              |      |         |        |         |
 
 
