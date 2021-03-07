@@ -55,6 +55,7 @@ On the in-game screen there is the same hud on top that can be seen on the Stage
 ## Game Over
 
 On this screen we can see bomberman hurted and telling the player the score. The player can decide between continue or end.
+If the player selects continue, an animation of bomberman showing strength is played
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)
 
