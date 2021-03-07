@@ -11,7 +11,7 @@
 - [Enemies](#enemies)
    * [Minions](#minions)
    * [Boss](#boss)
-- [Level](#Level)
+- [Level](#level)
   * [Stage 1](#stage-1)
   * [Stage 2](#stage-2)
   * [Stage 3](#stage-3)
@@ -31,7 +31,7 @@ In order to complete the level, the player must destroy the number of [Core mech
 
 - When the time runs out, the player dies immediately
 
-- Once you have destroyed all the [Core mecha](#Environment) and the player has reached the [Glass Capsule](#environment), the enemies will die  (without giving you any points) and the [flowers](#Enviroument) will become coins. You will have 15 seconds to pick as many coins as you can. 
+- Once you have destroyed all the [Core mecha](#Environment) and the player has reached the [Glass Capsule](#environment), the enemies will die  (without giving you any points) and the [flowers](#Enviroument) will become [coins](#items). You will have 15 seconds to pick as many coins as you can. 
 
 - When the player’s lives run out, the stage will restart and all the power ups will be lost.
 
@@ -68,12 +68,12 @@ In order to complete the level, the player must destroy the number of [Core mech
 
 |                            Sprite                            | Destructible |                         Description                          |
 | :----------------------------------------------------------: | :----------: | :----------------------------------------------------------: |
-| ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      | -destroy all to pass the level.<br />-when destroyed will give you 800 points. |
-| ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      | -positions are fixed in the level.<br />-when destroyed will give you 100 points. |
+| ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      | -Destroy all of them to pass the level.<br />-When destroyed it will give 800 points. |
+| ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      | -Positions are fixed in the level.<br />-When destroyed it will give 100 points. |
 | ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly.<br />-exist a probability to return a power up. |
-| ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      |              -positions are fixed in the level.              |
-| ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Bridge.png)<br />Bridge |      No      | -above a bridge you cannot put a bomb, neither will the bomb explode.<br />-when someone passes over, the bridge will deform. |
-| ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)<br />Glass Capsule |     Yes      | -obtain the slate fragments to get to the next stage.<br />-automatically break when you destroy all Core mecha in the level. |
+| ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      |              -Positions are fixed in the level.              |
+| ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Bridge.png)<br />Bridge |      No      | -Bombs can't affect bridges nor can be placed on them.<br />-When someone passes over, either player or enemy, the bridge will deform. |
+| ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)<br />Glass Capsule |     Yes      | -Obtain the slate fragment to get to the next stage.<br />-Automatically breaks when you destroy all the Core mecha in the level. |
 
 
 
@@ -93,11 +93,11 @@ Some power-ups are kept between stages until the player loses or runs out of liv
 
 |                            Sprite                            | Destructible |              Description               |
 | :----------------------------------------------------------: | :----------: | :------------------------------------: |
-| ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb |     Yes      |     player can place one more bomb     |
-| ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame |     Yes      | makes the range of the bombardment +1  |
-| ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick |     Yes      |    allows the player kick the Bomb     |
-| ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest |     Yes      | make player invincible for "X" seconds |
-| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      |        will give you 500 points        |
+| ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb |     Yes      |     Allows the player to place one more bomb     |
+| ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame |     Yes      | Augments the explosion tiles by 1  |
+| ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick |     Yes      |    Allows the player to kick Bombs     |
+| ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest |     Yes      | Makes the player invincible to any damage for a short amount of time |
+| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      |        Gives 500 points       |
 
 
 
@@ -121,17 +121,18 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 ------
 
 # Enemies
+All the enemies share a similar IA when it comes to random movement.
 
-**Random movement:** each time it passes through a crossroads, it has the possibility of changing direction, each time it collides with a wall, it has the possibility of going backwards or changing direction.
+**Random movement:** Each time an enemy passes through a crossroad, it triggers the possibility of changing direction. When it collides with a wall, it has the possibility of either going backwards or changing directions.
 
 ## Minions
 
 |                            Sprite                            | Life | Score | Speed  |                           Special                            |
 | :----------------------------------------------------------: | :--: | :---: | :----: | :----------------------------------------------------------: |
-| ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka |  1   |  100  | Medium | -random movement.<br />-if the player approaches horizontally, he stays still. |
-| ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |                      -random movement.                       |
-| ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |                      -random movement.                       |
-| ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium | -try to catch the Bomberman with the shortest possible path.<br /> |
+| ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka |  1   |  100  | Medium | -Random movement.<br />-If the player approaches two tiles horizontally, he stays still. |
+| ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |                      -Random movement.                     |
+| ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |                      -Random movement.                       |
+| ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium | -Tries to catch the Bomberman with the shortest possible path.<br /> |
 | ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover &<br /> Core Mecha |  1   |  500  | Medium | -random movement.<br />-when the robot dies, the Core Mecha falls to the ground.<br />-the player gets damaged if it falls in the same tile where the player is. |
 
 ## Boss
@@ -145,7 +146,7 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 
 ------
 
-# Level: Mori Mori Forest
+# Level
 
 ## Stage 1
 
