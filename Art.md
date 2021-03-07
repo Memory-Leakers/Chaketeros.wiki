@@ -89,7 +89,7 @@ The part of the game we're developing is divided in three Stages and one boss st
 ## Stages Art
 The art during the three stages is of a wild jungle, putting the player surrounded everywhere by jungle trees, with some cliffs with wooden bridges. The unavoidable obstacles here are stones, and the destroyables ones are red and yellow flowers. 
 
-**Stages 1, 2 and 3**
+### **Stages 1, 2 and 3**
 Here's an example of what the stages look like. There are no differences between stage 1, 2 and 3 except the last two have a wooden bridge on some point.
 
 _Wooden bridge on Stage 2_
@@ -100,10 +100,12 @@ _Wooden bridge on Stage 3_
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/stage3bridge.bmp)
 
-**Stage Select room**
+### **Stage Select room**
+In the Stage Select room we have a stone room with a green aura, where we can see the pieces collected.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/selectStageroom.bmp)
 
-**Boss Battle room**
+### **Boss Battle room**
+The boss room is the same as the stage select, but five rows of red and white boxes appear. 
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/bossRoom.bmp)
