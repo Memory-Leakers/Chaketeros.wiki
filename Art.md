@@ -106,6 +106,6 @@ In the Stage Select room we have a stone room with a green aura, where we can se
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/selectStageroom.bmp)
 
 ### **Boss Battle room**
-The boss room is the same as the stage select, but five rows of red and white boxes appear. 
+The boss room is the same as the stage select, but five rows of red and white boxes appear. The three pieces collected during the stages form an emblem on the middle of the room.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/bossRoom.bmp)
