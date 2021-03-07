@@ -3,6 +3,9 @@
 - [Similar Games](#Similar-Games) 
 - [Technical Profile](#Technical-Profile)
 - [History](#History)
+
+------
+
 # Genre
 [Mega Bomberman](https://es.wikipedia.org/wiki/Mega_Bomberman) is an [action](https://en.wikipedia.org/wiki/Action_game),[maze](https://en.wikipedia.org/wiki/List_of_maze_video_games) game, which means that the main character , will have to use whatever he has in his hands,while he is running through mazes,with the main purpose of defeating the antagonist in the game's story . In addition to that, Bomberman is the type of game that requires quick player actions and memorize levels and enemies behaviour to escape from the monsters as well as a little bit of strategy. It has two play modes singleplayer and multiplayer, the multiplayer mode it's a free-for-all.
 
@@ -14,6 +17,8 @@ _Mega Bomberman screenshot_
 Making a brief reminder of the past of maze-style videogames, this type of games began in 1959 with [Mouse in the Maze ](https://en.wikipedia.org/wiki/Early_history_of_video_games#Interactive_visual_games). This genre stood out in the earlies 80's after the realease of [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man), and many years after with the Bomberman saga.
 
 Nowadays bomberman is still in the market and i think that will be in the market everytime that a new generation of consoles go on sale.
+
+------
 
 # Similar Games
 Bomberman is a very unique saga and that's one of the main reasons of why is difficult to choose a game that resembles bomberman.  If pacman wouldn't have succeeded, maze genre games hadn't been what they are.That's why some people think that Hudson Soft was  influenced by [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man) , However,the only games that are akin to bomberman are the ones from the same saga.
@@ -30,6 +35,8 @@ _Front cover of Bomberman_
 ![Atomic Punk](https://static.wikia.nocookie.net/bomberman/images/2/20/Bomber_Boy_Art.jpg/revision/latest?cb=20120701032902)
 
 _Front cover of Atomic Punk_
+
+------
 
 # Technical Profile
 
@@ -49,6 +56,8 @@ _Graphic processing unit Sega 315-5313_
 * **Resolution:** Sega mega drive used three types of resolutions 320x224px in [NTSC regions](https://en.wikipedia.org/wiki/NTSC)(North America), 320x240px in [PAL regions](https://en.wikipedia.org/wiki/PAL_region)(Most of Asia,Africa,Europe,South America,Oceania) not many games used that  resolution because they weren't able to make it work , that's one of the reasons, why games like Mega Bomberman were played at 256x224. The console provide a 512 color palette.
 
 * **FPS:** Sega mega drive usually ran Mega Bomberman at 60fps.
+
+------
 
 # History:
 
