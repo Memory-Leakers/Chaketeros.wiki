@@ -14,6 +14,7 @@ In the game, the player is placed on different stages where he must destroy two 
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameTitle.jpg)
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameImage.jpg)
+
 ------
 
 # Team Members
