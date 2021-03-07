@@ -1,6 +1,7 @@
 # Page Content
 
-- [Objective](#objective)
+- [Detailed rules](#detailed rules)
+   * [Objective](#objective)  
 - [Player](#player)
    * [Bomb](#bomb)  
 - [Enviroument](#enviroument)  
@@ -21,7 +22,13 @@
 
 ------
 
-# Objective
+# Detailed rules
+
+
+
+
+
+## -Objective
 
 To pass the level, the objectives next to the time counter need to be destroyed.
 
@@ -123,5 +130,7 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 ![lv2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv2.png)
 
 ## -Level 3
+
+There are two parts in the level 3, a door is opened to acces the secong part (time is not refreshed, but the respawn point  
 
 ![lv3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv3.png)
