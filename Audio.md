@@ -77,7 +77,7 @@ Stage 1, 2 and 3 share the same SFX with only a few exceptions. The sounds liste
 * [Purple Kangaroo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/In-Game%20Sounds/Objects_and_PowerUps_Sounds/G_PurpleKangarooSound.wav)
 * [Yellow Kangaroo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/In-Game%20Sounds/Objects_and_PowerUps_Sounds/G_YellowKangarooSound.wav)
 
-### Extra Points Sounds
+### [Extra Points](https://github.com/AdriaSeSa/Chaketeros/wiki/Design#extra-points) Sounds
 * [Extra Points Background](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/InGame%20Sounds/Extra_Points_Sounds/G_ExtraCoinsBackgroundSound.wav)
 * [Pick Coin](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/G_PickCoinSound.wav)
 * [Extra Points Step](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/G_ExtraPointsStep.wav)
