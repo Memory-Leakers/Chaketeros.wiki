@@ -16,7 +16,7 @@
    * [Boss Battle Room](#boss-battle-room)
 
 # Game Art Analysis
-As a Bomberman series game, Mega Bomberman uses a cartoon-like art style to create its world and characters. This is a carefree and childish look, wich complements with its simple and straight-forward story. In the concept art images, you can see how the art was conceived to be as recognizable as possible, using a colorful palette and extravagant characters. This concept art is brought into the game using pixel art. Even if the shapes can't be as expressive because of the pixel's limitation, it is hugely compensated by the use of colors, that give the game the charisma seen on the concept art. In conclusion, Mega Bomberman art style achieves a very charismatic and carefree look, friendly to all public and easily memorable.
+As a Bomberman series game, Mega Bomberman uses a cartoon-like art style to create its world and characters. This is a carefree and childish look, which complements with its simple and straight-forward story. In the concept art images, you can see how the art was conceived to be as recognizable as possible, using a colorful palette and extravagant characters. This concept art is brought into the game using pixel art. Even if the shapes can't be as expressive because of the pixel's limitation, it is hugely compensated by the use of colors, that give the game the charisma seen on the concept art. In conclusion, Mega Bomberman art style achieves a very charismatic and carefree look, friendly to all public and easily memorable.
 
 
 ## Concept art
