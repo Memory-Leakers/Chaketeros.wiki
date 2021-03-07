@@ -50,9 +50,7 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 ------
 
-# Player
-
-![Bomberman](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomberman.png)
+# Player![Bomberman](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomberman.png)
 
 - Can move around the map and place bombs.
 - The player can catch power-ups (if you have a [kick](#-item)))with the bomb.
