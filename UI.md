@@ -59,6 +59,7 @@ The text on top shows the name of the area and its number. At the bottom of the 
 ## Stage selection screen
 
 The Stage screen already contains the hud of the in-game screen, it can be seen on top of the screen. There is a map that represents the diferents stages of the Area and a text that tells you which stage is selected or also if you have selected the exit option. The background of this text represents a leaf, when the stage is cleared this leaf becomes the silhouette of bomberman.
+
 You can use the left arrow key to change the stage counter-clock wise and the right arrow key or up arrow key to change the stage clock wise. Press down key to Exit.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectStage_Screenshot.bmp)
