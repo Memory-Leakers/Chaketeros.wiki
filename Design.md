@@ -41,7 +41,7 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 # Player
 
-## Bomb
+## -Bomb
 
 
 
@@ -70,7 +70,7 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 # Power-Up
 
-## Item
+## -Item
 
 |                            Sprite                            | Destructible | Description |
 | :----------------------------------------------------------: | :----------: | :---------: |
@@ -81,7 +81,7 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 
 
-## Louie
+## -Louie
 
 |                            Sprite                            | Hability |
 | :----------------------------------------------------------: | :------: |
@@ -99,7 +99,7 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 # Enemic
 
-## Minions
+## -Minions
 
 |                            Sprite                            | Life | Score | Speed  | Special |
 | :----------------------------------------------------------: | :--: | :---: | :----: | :-----: |
@@ -109,7 +109,7 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 | ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium |         |
 | ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover & Core Mecha |  1   |  500  | Medium |         |
 
-## Boss
+## -Boss
 
 |                            Sprite                            | Life | Score | Speed  | Special |
 | :----------------------------------------------------------: | :--: | :---: | :----: | :-----: |
@@ -122,14 +122,14 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 # Level
 
-## Level 1
+## -Level 1
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
 
-## Level 2
+## -Level 2
 
 ![lv2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv2.png)
 
-## Level 3
+## -Level 3
 
 ![lv3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv3.png)
