@@ -25,9 +25,18 @@
 # Detailed rules
 
 - When the time runs out, the player dies immediately
+
 - Once you have destroyed all the [Core mecha](#Enviroument), the enemies will die directly (without giving you points), and the [flowers](#Enviroument) will become coins and you will have 15s to catch, if you manage to catch all the coins, it an early closure
+
 - When the player’s lives use up, it should restart the level, and all the power ups getten will be lost
+
 - Once you have passed the stage, even if you play again, Core mecha will no longer appear, you can pass the stage.
+
+- Everytime a stage is complete the emblem is placed inside the platform on the center of the stage screen 
+
+  [^stage screen]: Art.Stage Select Room
+
+  
 
 ## -Objective
 
@@ -135,14 +144,6 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 ## -Level 1
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
-
-|      |      |      |
-| ---- | ---- | ---- |
-|      |      |      |
-|      |      |      |
-|      |      |      |
-
-
 
 ## -Level 2
 
