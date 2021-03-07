@@ -56,7 +56,7 @@ In the player Sprites folder we have all the player-related sprites, meaning eve
 ## PowerUps Sprites
 We have placed the powerups images and their destroying animation in this folder.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png) to see the **powerups**sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png) to see the **powerups** sprites.
 
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/ItemDestroyedSheet.png) to see the **destroying powerups** sprites.
 
@@ -84,3 +84,9 @@ We have put together all the UI-related sprites.
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/GameOver.png) to see the **Game Over** UI sprites.
 
 # Level Art 
+The part of the game we're developing is divided in three Stages and one boss stage. The boss stage is almost the same as the Area Select stage, only differences being the boxes that appear during the fight.
+
+## Stages Art
+The art during the three stages is of a wild jungle, putting the player surrounded everywhere by jungle trees, with some cliffs with wooden bridges. The unavoidable obstacles here are stones, and the destroyables ones are red and yellow flowers. 
+
+**Stage 1** 
