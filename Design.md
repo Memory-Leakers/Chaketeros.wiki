@@ -105,7 +105,7 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 ------
 
-# **Enemic**
+# Enemic
 
 **Random movement:** each time it passes through a crossroads, it has the possibility of changing direction, each time it collides with a wall, it has the possibility of going backwards or changing direction.
 
@@ -130,11 +130,19 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 ------
 
-# **Level:** Mori Mori Forest
+# Level: Mori Mori Forest
 
 ## -Level 1
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
+
+|      |      |      |
+| ---- | ---- | ---- |
+|      |      |      |
+|      |      |      |
+|      |      |      |
+
+
 
 ## -Level 2
 
