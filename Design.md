@@ -141,8 +141,8 @@ All the enemies share a similar IA when it comes to random movement.
 
 |                            Sprite                            | Life | Score |       Speed       |                           Special                            |
 | :----------------------------------------------------------: | :--: | :---: | :---------------: | :----------------------------------------------------------: |
-| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   |       Fast        | -Controls Bananacher.<br />-Saru runs away from the player.<br />-The range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top -> Left/Right -> Repeats it 2 tiles/down.<br />-Adds movement speed buffs to Bananacher from time to time. |
-| ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher.png)<br />Bananacher |  8   |   0   | Medium (Variable) |           -If the monkey dies, Bananacha also dies           |
+| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru1.png)<br />Saru |  4   |   0   |       Fast        | -Controls Bananacher.<br />-Saru runs away from the player.<br />-The range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top -> Left/Right -> Repeats it 2 tiles/down.<br />-Adds movement speed buffs to Bananacher from time to time. |
+| ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher1.png)<br />Bananacher |  8   |   0   | Medium (Variable) |           -If the monkey dies, Bananacha also dies           |
 
 
 
