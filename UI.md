@@ -22,19 +22,19 @@
 
 ## Main menu 
 
-|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/anim.gif)   | When the game starts, the player is received with an initial animation where the logo of Sega is showed. This video is a short introduction to the game's lore. |
+|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/anim.gif)   | When the game starts, the player is received with an initial animation where the logo of Sega is showed. This animation is a short introduction to the game's lore. This animation can be skiped by presing the start button. |
 | ---- | ------------------------------------------------------------ |
-|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/MainTitleScreen.jpg)   | Once the animation ends, the player is placed on the title screen where the game mode can be choose. With the keys arrow up and arrow down. If no button is pressed on this screen, the initial animation is replayed. |
-|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectArea_Screenshot.bmp)   | If the player decides to enter on the first option (Normal Game), the player is moved to Area(level) selection screen. From this screen |
+|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/MainTitleScreen.jpg)   | Once the animation ends, the player is placed on the title screen where the desired game mode can be choosed. It can be selected with the keys arrow up and arrow down and the start button. If no button is pressed on this screen, the initial animation is replayed. |
+|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectArea_Screenshot.bmp)   | If the player decides to enter on the first option (Normal Game), the player is moved to Area selection screen. |
 |   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectStage_Screenshot.bmp)   | After selecting an area(level) the player is moved to the stage selection screen where the player can decide which stage wants to play. |
 
 ## In-Game
 
-|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameImage.jpg)   | Once the stage is selected the player is moved to the stage. From this point there are 2 possible screen where the player can be moved. Apart from that, if the game is paused, this screen is updated with a PAUSE text on the top HUD. |
+|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameImage.jpg)   | Once the stage is selected the player is moved to the stage. From this point there are 2 possible screens where the player can be moved. Apart from that, if the game is paused, this screen is updated with a PAUSE text on the top HUD. |
 | ---- | ------------------------------------------------------------ |
 |   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectStage_Screenshot.bmp)   | If the player wins the game he will be returned to the stage selection screen. If the level completed is the boss level, the player will be moved back to the area(level) screen. |
-|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)   | If instead of wining the player loses all the lives a screen with GAME OVER will be showed. From this screen the player can decide between restarting the stage or goin back to the main menu by selecting END. |
-|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectArea_Screenshot.bmp)   | If the player wins on the boss stage he is returned to the area screen.|
+|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)   | If instead of wining the player loses all the lives a screen with GAME OVER will be showed. From this screen the player can decide between restarting the stage or going back to the main menu by selecting END. |
+|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectArea_Screenshot.bmp)   | If the player wins on the boss stage he is returned to the area selection screen.|
 
 # Navigation map
 
@@ -44,21 +44,21 @@
 
 ## Main menu screen
 
-On the main menu there is a list of option with the game modes, the title of the game and information of the producer. 
+On the main menu there is a list of options with the game modes, the title of the game and information of the producer. 
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/MainTitleScreen.jpg)
 
 ## Area Selection screen
 
-On this screen we can see the diverse areas that we can choose to play represented as triangles. The character Bomberman is always on top of the area we have on selection, he moves around with a plane.
+On this screen we can see the differents areas that the player can choose to play represented as triangles. The character Bomberman is always on top of the area we have on selection, he moves around with a plane.
 
-The text on top shows the name of the area and its number. On the bottom there is a text that tells the player how to select the area.
+The text on top shows the name of the area and its number. At the bottom of the screen there is a text that tells the player how to select the area.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectArea_Screenshot.bmp)
 
 ## Stage selection screen
 
-The Stage screen already contains the hud of the in-game screen, it can be seen on top of the screen. There is a map that represents the diverses stages of the Area and a text that tells you which stage is selected or also if you have selected the exit option. The background of this text represents a leaf, when the stage is cleared this leaf becomes the silhouette of bomberman.
+The Stage screen already contains the hud of the in-game screen, it can be seen on top of the screen. There is a map that represents the diferents stages of the Area and a text that tells you which stage is selected or also if you have selected the exit option. The background of this text represents a leaf, when the stage is cleared this leaf becomes the silhouette of bomberman.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectStage_Screenshot.bmp)
 
