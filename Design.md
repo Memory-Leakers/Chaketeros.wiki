@@ -154,7 +154,7 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
 
-**Enemic:** 2 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
+**Enemic: **2 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
 
 **Enviroument:**
 
@@ -164,8 +164,30 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 ![lv2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv2.png)
 
-## -Stage 2
+**Enemic:** 2 x ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png); 1 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
+
+**Enviroument:**
+
+**Power-up:**
+
+## -Stage 3
 
  The stage3 has 2 parts, the second part can be accessed when all Core Mecha are destroyed and the door on the map opens. The time left is kept but a new spawn point is placed on the second map
 
 ![lv3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv3.png)
+
+### <u>Part 1</u>
+
+**Enemic:** 2 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
+
+**Enviroument:**
+
+**Power-up:**
+
+### <u>Part2</u>
+
+**Enemic:** 1 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); 1 x ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png); 2 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png) ;1 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png);1 x ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)
+
+**Enviroument:**
+
+**Power-up:**
