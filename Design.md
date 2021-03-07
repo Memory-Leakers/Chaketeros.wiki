@@ -32,7 +32,7 @@ In order to complete the level, the player must destroy the number of [Core mech
 
 - When the time runs out, the player dies immediately
 
-- Once you have destroyed all the [Core mecha](#Environment) and the player has reached the [Glass Capsule](#environment), the enemies will die  (without giving you any points) and the [flowers](#Enviroument) will become [coins](#items), starting the [Extra Points Scenario](#extra-points). 
+- Once you have destroyed all the Core mecha and the player has reached the [Glass Capsule](#environment), the enemies will die  (without giving you any points) and the [flowers](#Enviroument) will become [coins](#items), starting the [Extra Points Scenario](#extra-points). 
 
 - When the player’s lives run out, the stage will restart and all the power ups will be lost.
 
