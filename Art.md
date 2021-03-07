@@ -102,6 +102,7 @@ We have put together all the UI-related sprites.
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/BigMoney.png) to see the **Pieces** UI sprites.
 
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/GameOver.png) to see the **Game Over** UI sprites.
+
 ------
 
 # Level Art 
