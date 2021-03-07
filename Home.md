@@ -1,8 +1,9 @@
 
 # Chaketeros Project 1: Mega Bomberman
-
+------
 # Logo
 ![Logo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/TeamLogo.png)
+------
 
 # Mega Bomberman
 
@@ -12,6 +13,7 @@ In the game, the player is placed on different stages where he must destroy two 
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameTitle.jpg)
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameImage.jpg)
+------
 
 # Team Members
 **Zhida Chen**
@@ -29,6 +31,7 @@ In the game, the player is placed on different stages where he must destroy two 
 **Adrià Sellarés**
 
 * Github: [AdriaSeSa](https://github.com/AdriaSeSa)
+------
 
 # Index
 
