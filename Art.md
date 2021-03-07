@@ -1,3 +1,20 @@
+# Page Content
+
+- [Game Art Analysis](#game-art-analysis)
+   * [Concept Art](#concept-art)
+
+- [Sprites](#sprites)
+   * [Enemies Sprites](#enemies-sprites)
+   * [Environment Sprites](#environment-sprites)
+   * [Player Sprites](#player-sprites)
+   * [PowerUps Sprites](#powerups-sprites)
+   * [UI Sprites](#ui-sprites)
+
+- [Level Art](#level-art)
+   * [Stages Art](#stages-art)
+   * [Stage Select Room](#stage-select-room)
+   * [Boss Battle Room](#boss-battle-room)
+
 # Game Art Analysis
 As a Bomberman series game, Mega Bomberman uses a cartoon-like art style to create its world and characters. This is a carefree and childish look, wich complements with its simple and straight-forward story. In the concept art images, you can see how the art was conceived to be as recognizable as possible, using a colorful palette and extravagant characters. This concept art is brought into the game using pixel art. Even if the shapes can't be as expressive because of the pixel's limitation, it is hugely compensated by the use of colors, that give the game the charisma seen on the concept art. In conclusion, Mega Bomberman art style achieves a very charismatic and carefree look, friendly to all public and easily memorable.
 
@@ -100,12 +117,12 @@ _Wooden bridge on Stage 3_
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/stage3bridge.bmp)
 
-### **Stage Select room**
+## **Stage Select room**
 In the Stage Select room we have a stone room with a green aura, where we can see the pieces collected.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/selectStageroom.bmp)
 
-### **Boss Battle room**
+## **Boss Battle room**
 The boss room is the same as the stage select, but five rows of red and white boxes appear. The three pieces collected during the stages form an emblem on the middle of the room.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/bossRoom.bmp)
