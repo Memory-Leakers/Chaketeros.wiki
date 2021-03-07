@@ -154,7 +154,11 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
 
-In this stage have 2 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png), 2 x ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png) and  4 x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)
+**Enemic:** 2 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
+
+**Enviroument:**
+
+**Power-up:**
 
 ## -Stage 2
 
