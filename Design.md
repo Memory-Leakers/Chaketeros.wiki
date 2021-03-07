@@ -5,16 +5,16 @@
 - [Player](#player)
    * [Bomb](#bomb)  
 - [Environment](#environment)  
-- [Power Up](#power-up)
-   * [Item](#item)
+- [Power Up](#power-ups)
+   * [Item](#items)
    * [Louies](#louies)
 - [Enemies](#enemies)
    * [Minions](#minions)
    * [Boss](#boss)
 - [Level](#Level)
-  * [Stage 1](#-stage-1)
-  * [Stage 2](#-stage-2)
-  * [Stage 3](#-stage-3)
+  * [Stage 1](#stage-1)
+  * [Stage 2](#stage-2)
+  * [Stage 3](#stage-3)
 
 
 
@@ -83,13 +83,13 @@ In order to complete the level, the player must destroy the number of [Core mech
 
 ------
 
-# Power-Up
+# Power-Ups
 
 Can be destroyed by a bomb explosion.
 
 Some power-ups are kept between stages until the player loses or runs out of lives.
 
-## Item
+## Items
 
 |                            Sprite                            | Destructible |              Description               |
 | :----------------------------------------------------------: | :----------: | :------------------------------------: |
@@ -101,7 +101,7 @@ Some power-ups are kept between stages until the player loses or runs out of liv
 
 
 
-## Louie
+## Louies
 
 Louie is a good kangaroo companion for the Bomberman, each one has a different ability and protects the player from one attack.
 
