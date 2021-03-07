@@ -24,9 +24,11 @@
 
 # Detailed rules
 
+-When the time runs out, the player dies immediately
 
+-Once you have destroyed all the [Core mecha](#Enviroument), the enemies will die directly (without giving you points), and the flowers will become coins and you will have 15s to catch, if you manage to catch all the coins, it an early closure
 
-
+-When the player’s lives use up, it should restart the level, and all the power ups getten will be lost
 
 ## -Objective
 
@@ -40,9 +42,11 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 # Player
 
+![Bomberman](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomberman.png)
+
 ## -Bomb
 
-
+![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomb.png)
 
 
 
@@ -56,8 +60,9 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 | ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      | -positions are fixed in the level<br />-when destroyed will give you 100 points |
 | ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly<br />-exist a probability to return a power up |
 | ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      | -positions are fixed in the level                            |
+| ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Bridge.png)<br />Bridge |      No      | -above a bridge you cannot put a bomb, neither will the bomb explode<br />-when someone passes over, the bridge will deform |
 | ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      | -will give you 500 points                                    |
-| ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png) |     Yes      | -obtain the slate fragments to get to the next stage<br />-automatically break when you destroy all Core mecha in the level |
+| ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)<br />Glass Capsule |     Yes      | -obtain the slate fragments to get to the next stage<br />-automatically break when you destroy all Core mecha in the level |
 
 
 
@@ -130,7 +135,5 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 ![lv2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv2.png)
 
 ## -Level 3
-
-There are two parts in the level 3, a door is opened to acces the secong part (time is not refreshed, but the respawn point  
 
 ![lv3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv3.png)
