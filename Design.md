@@ -22,7 +22,7 @@
 
 ------
 
-# -Objective
+# Objective
 
 In order to complete the level, the player must destroy the number of [Core mechas](#Environment) indicated on the UI. To do this, the player will have to break through obstacles using his bomb. Once the Core Mechas are destroyed, the player has to go to the [Glass Capsule](#environment) to complete the level.
 
