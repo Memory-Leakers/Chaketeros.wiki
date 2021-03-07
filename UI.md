@@ -6,7 +6,7 @@
 
 ## Start & main menu
 
-|      | When the game starts, the player is received with an initial animation where the logo of Sega is showed. This video is a short introduction to the game's lore. |
+|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/anim.gif)   | When the game starts, the player is received with an initial animation where the logo of Sega is showed. This video is a short introduction to the game's lore. |
 | ---- | ------------------------------------------------------------ |
 |      | Once the animation ends, the player is placed on the title screen where the game mode can be choose. With the keys arrow up and arrow down. If no button is pressed on this screen, the initial animation is replayed. |
 |      | If the player decides to enter on the first option (Normal Game), the player is moved to Area(level) selection screen. From this screen |
