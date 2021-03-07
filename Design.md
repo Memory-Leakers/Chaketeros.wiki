@@ -32,7 +32,7 @@
 
 - Once you have passed the stage, even if you play again, Core mecha will no longer appear, you can pass the stage.
 
-- Everytime a stage is complete the emblem is placed inside the platform on the center of the stage screen [*(Figura: Art.Level_Art.Stage_Art.Stage_Select_room)*](https://github.com/AdriaSeSa/Chaketeros/wiki/Art####stage-select-room)
+- Everytime a stage is complete the emblem is placed inside the platform on the center of the stage screen [*(Figura: Art.Level Art.Stage Art.Stage Select room)*](https://github.com/AdriaSeSa/Chaketeros/wiki/Art/####stage-select-room)
 
   
 
