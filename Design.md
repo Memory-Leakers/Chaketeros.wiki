@@ -108,7 +108,7 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 |                            Sprite                            |                 Hability                  |
 | :----------------------------------------------------------: | :---------------------------------------: |
 | ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |           Randomly gets a Louie            |
-| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue | Can kick a bomb (wich can also go over obstacles) |
+| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue | Can kick a bomb (which can also go over obstacles) |
 | ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |                Can do a sprint                |
 | ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |                Just dances!                 |
 | ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          Can jump over obstacles          |
