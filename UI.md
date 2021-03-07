@@ -1,5 +1,5 @@
 # Page Content
-
+- [Game workflow](#game-workflow)
 [TOC]
 ***
 
