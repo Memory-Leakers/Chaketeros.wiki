@@ -1,6 +1,6 @@
 # Page Content
 
-- [Detailed rules](#detailed rules)
+- [Detailed-rules](#detailed-rules)
    * [Objective](#-objective)  
 - [Player](#player)
    * [Bomb](#-bomb)  
