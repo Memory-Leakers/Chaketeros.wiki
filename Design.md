@@ -23,8 +23,9 @@
   * [Level2](#mions)
   * [Level3](#mions)
 
-
 # Objective
+
+To pass the level, the objectives next to the time counter need to be destroyed.
 
 
 # Player
@@ -33,12 +34,13 @@
 
 # Enviroument
 
-|                            Sprite                            | Destructible | Description |
-| :----------------------------------------------------------: | :----------: | :---------: |
-| ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      |             |
-| ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      |             |
-| ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      |             |
-| ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      |             |
+|                            Sprite                            | Destructible |                         Description                          |
+| :----------------------------------------------------------: | :----------: | :----------------------------------------------------------: |
+| ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      | -destroy all to pass the level<br />when destroyed will give you 800 points |
+| ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      | -positions are fixed in the level<br />-when destroyed will give you 100 points |
+| ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly.<br />-exist a probability to return a power up |
+| ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      |              -positions are fixed in the level               |
+| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      |                  -will give you 500 points                   |
 
 
 
@@ -46,12 +48,12 @@
 
 ## Item
 
-|        Sprite         | Description |
-| :-------------------: | :---------: |
-|  ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb   |             |
-|  ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame  |             |
-|  ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick     |             |
-|  ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest    |             |
+|                            Sprite                            | Destructible | Description |
+| :----------------------------------------------------------: | :----------: | :---------: |
+| ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb |     Yes      |             |
+| ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame |     Yes      |             |
+| ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick |     Yes      |             |
+| ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest |     Yes      |             |
 
 
 
