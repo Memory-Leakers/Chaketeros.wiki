@@ -26,7 +26,51 @@
 
 # HUD Analysis
 
+## Main menu
 
+On the main menu there is a list of option with the game modes, the title of the game and information of the producer.
+
+## Area Selection screen
+
+On this screen we can see the diverse areas that we can select to play represented as triangles. The character Bomberman is always on top of the area we have on selection, he moves around with a plane.
+
+The text on top shows the name of the area and its number. On the bottom there is a text that tells the player how to select the area.
+
+## Stage selection screen
+
+The Stage screen already contains the hud of the in-game screen, it can be seen on top of the screen. There is a map that represents the diverses stages of the Area and a text that tells you which stage is selected or also if you have selected the exit option. The background of this text represents a leaf, when the stage is cleared this leaf becomes the siloueth of bomberman.
+
+## In Game
+
+On the in-game screen there is the same hud on top that can be seen on the Stage selection screen. This hud has a timer on the left that represents the remaing time that the player has to complete the stage. On the timer's right there is a Core Mecha, those represents the things that the player needs to destroy for the level completion. Once one of this Core Mecha is destroyed, it will be represented with a cross on top. On the right side of the hud there is a lives counter and on the center of the screen a Score marker.
+
+## Game Over
+
+On this screen we can see bomberman hurted and telling the player the score. The player can decide between continue or end.
+
+# Assets
+## Main menu screen
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/MainMenu.png)
+
+## Area screen
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Levels.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Area.png)
+
+## Stage
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StageSelectUI.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Stages.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StartText.png)
+
+## Misc
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Misc.png)
+
+## Game over screen
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/GameOver.png)
 
 
 
