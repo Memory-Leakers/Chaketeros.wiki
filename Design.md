@@ -54,9 +54,18 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 ![Bomberman](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomberman.png)
 
+- Can move around the map and place bombs.
+- The player can catch power-ups (if you have a [kick](#-item)))with the bomb.
+- The player has 3 lives.
+-  Fast move speed.
+
 ## -Bomb
 
 ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomb.png)
+
+- The bombs exploded after 3seconds.
+-  If the explosion collides with another bomb, this one also explodes.
+- The initial range of the bomb explosion area is of 2 tiles.
 
 
 
@@ -83,7 +92,9 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 # Power-Up
 
-Some power ups are preserved (even after the next level passes) until the player loses all lives.
+Can be destroyed by a bomb explosion.
+
+Some power-ups are kept between stages until the player loses or the lives.
 
 ## -Item
 
@@ -103,12 +114,12 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 |                            Sprite                            |                 Hability                  |
 | :----------------------------------------------------------: | :---------------------------------------: |
-| ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |           Randomly get a Louie            |
-| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue | Can kick the bomb (can go over obstacles) |
-| ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |                Can sprint                 |
-| ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |                Just dance                 |
-| ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          Can jump over obstacles          |
-| ![Yellow](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(yellow).png)<br />Yellow |           Can kick soft blocks            |
+| ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |           randomly get a Louie            |
+| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue | can kick the bomb (can go over obstacles) |
+| ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |                can sprint                 |
+| ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |                just dance                 |
+| ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          can jump over obstacles          |
+| ![Yellow](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(yellow).png)<br />Yellow |           can kick soft blocks            |
 
 
 
@@ -128,14 +139,14 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 | ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |                      -random movement.                       |
 | ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |                      -random movement.                       |
 | ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium | -try to catch the Bomberman with the shortest possible path.<br /> |
-| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover & Core Mecha |  1   |  500  | Medium | -random movement.<br />-when the robot dies, the Core Mecha falls to the ground.<br />-the player gets damaged if it falls in the same tile where the player is. |
+| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover &<br /> Core Mecha |  1   |  500  | Medium | -random movement.<br />-when the robot dies, the Core Mecha falls to the ground.<br />-the player gets damaged if it falls in the same tile where the player is. |
 
 ## -Boss
 
 |                            Sprite                            | Life | Score |       Speed       |                           Special                            |
 | :----------------------------------------------------------: | :--: | :---: | :---------------: | :----------------------------------------------------------: |
-| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   |       Fast        | -controls Bananacher.<br />-Saru run away from the player.<br />-the range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top->Left/Right-> repeats it 2 tiles/down.<br />-add movement speed buffs to rabbits from time to time. |
-| ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher.png)<br />Bananacher |  8   |   0   | Medium (Variable) |           -If the monkey dies, Bananacha also dies           |
+| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   |       Fast        | -controls Bananacher.<br />-Saru run away from the player.<br />-the range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top -> Left/Right -> repeats it 2 tiles/down.<br />-add movement speed buffs to rabbits from time to time. |
+| ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher.png)<br />Bananacher |  8   |   0   | Medium (Variable) |           -if the monkey dies, Bananacha also dies           |
 
 
 
