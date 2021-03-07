@@ -15,6 +15,8 @@
    * [Stage Select Room](#stage-select-room)
    * [Boss Battle Room](#boss-battle-room)
 
+------
+
 # Game Art Analysis
 As a Bomberman series game, Mega Bomberman uses a cartoon-like art style to create its world and characters. This is a carefree and childish look, which complements with its simple and straight-forward story. In the concept art images, you can see how the art was conceived to be as recognizable as possible, using a colorful palette and extravagant characters. This concept art is brought into the game using pixel art. Even if the shapes can't be as expressive because of the pixel's limitation, it is hugely compensated by the use of colors, that give the game the charisma seen on the concept art. In conclusion, Mega Bomberman art style achieves a very charismatic and carefree look, friendly to all public and easily memorable.
 
@@ -29,6 +31,7 @@ As a Bomberman series game, Mega Bomberman uses a cartoon-like art style to crea
 ![concept4](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/concept4.jpg)
 ***
 
+------
 
 # Sprites
 We have separated our sprites into five categories: Enemies sprites, Environment Sprites, Player Sprites, PowerUps Sprites and UI sprites.
@@ -99,6 +102,7 @@ We have put together all the UI-related sprites.
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/BigMoney.png) to see the **Pieces** UI sprites.
 
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/GameOver.png) to see the **Game Over** UI sprites.
+------
 
 # Level Art 
 The part of the game we're developing is divided in three Stages and one boss stage. The boss stage is almost the same as the Area Select stage, only differences being the boxes that appear during the fight.
@@ -129,3 +133,5 @@ In the Stage Select room we have a greenish stone room surrounded by white greek
 The boss room is the same as the stage select, but five rows of red and white boxes appear. The three pieces collected during the stages form an emblem on the middle of the room.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/bossRoom.bmp)
+
+------
