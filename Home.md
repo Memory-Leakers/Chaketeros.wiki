@@ -1,7 +1,8 @@
-![Logo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/TeamLogo.png)
+
 # Chaketeros Project 1: Mega Bomberman
 
-# Team Photo
+# Logo
+![Logo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/TeamLogo.png)
 
 # Mega Bomberman
 
