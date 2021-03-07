@@ -36,11 +36,11 @@ We have separated our sprites into five categories: Enemies sprites, Environment
 ## Enemies Sprites
 Here we have the boss's sprites separated form each character (monkey and banana) and all enemy sprites together into a spritesheet.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Enemies.png) to see all enemies sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Enemies.png) to see **all enemies** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Banana.png) to see Bananacher (banana boss) sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Banana.png) to see **Bananacher** (banana boss) sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Monkey.png) to see Saru (monkey boss) sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Monkey.png) to see **Saru** (monkey boss) sprites.
 
 ## Environment Sprites
 On the environment sprites we have put together every sprite that is not part of the player nor the enemies, as obstacles, coins, bridges, etc...
