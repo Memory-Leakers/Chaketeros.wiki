@@ -89,4 +89,10 @@ The part of the game we're developing is divided in three Stages and one boss st
 ## Stages Art
 The art during the three stages is of a wild jungle, putting the player surrounded everywhere by jungle trees, with some cliffs with wooden bridges. The unavoidable obstacles here are stones, and the destroyables ones are red and yellow flowers. 
 
-**Stage 1** 
+**Stages 1, 2 and 3**
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levelScreenshot.bmp)
+
+**Stage Select room**
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/selectStageroom.bmp)
