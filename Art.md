@@ -69,7 +69,7 @@ In the player Sprites folder we have all the player-related sprites, meaning eve
 
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/Kangaroo.png) to see the **mounted Bomberman** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/Kangaroo.png) to see the **Louies** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Louies.png) to see the **Louies** sprites.
 
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/KangarooJump.png) to see the **jumping kangaroo** sprites.
 
