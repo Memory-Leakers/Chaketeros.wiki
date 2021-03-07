@@ -109,16 +109,19 @@ The art during the three stages is of a wild jungle, putting the player surround
 ### **Stages 1, 2 and 3**
 Here's an example of what the stages look like. There are no differences between stage 1, 2 and 3 except the last two have a wooden bridge on some point.
 
-_Wooden bridge on Stage 2_
+
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levelScreenshot.bmp)
 
-_Wooden bridge on Stage 3_
+_Wooden bridge on Stage 2_
+
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/stage3bridge.bmp)
 
+_Wooden bridge on Stage 3_
+
 ## **Stage Select room**
-In the Stage Select room we have a stone room with a green aura, where we can see the pieces collected.
+In the Stage Select room we have a greenish stone room surrounded by white greek columns. In this room we can see how much pieces of the emblem we have collected.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/selectStageroom.bmp)
 
