@@ -70,8 +70,8 @@ _Graphic processing unit Sega 315-5313_
 
 One year later was re-developed by [westone](https://en.wikipedia.org/wiki/Westone_Bit_Entertainment) and re-published by Sega as **Mega Bomberman** on the Sega Mega Drive, this new version had a few differences with the original like,different music and more options on the multiplayer. 
 A few years later, at 2006 The PC Engine Bomberman 94' was launched in japan through Wii's online shop.   
-On 2009 Bomberman 94' was released in japan on PS3,PSP.It was not until 2009 that another bomberman was realeased outside Japan and it was the one before Bomberman 94', our fellow friend, Bomberman93'.
- Since then they didn't stop making remakes for the new generation of consoles for example on 2017 a bomberman was launched for WiiU. 
+On 2009 Bomberman 94' was released in japan on [PS3](https://ca.wikipedia.org/wiki/PlayStation_3),[PSP](https://ca.wikipedia.org/wiki/PlayStation_Portable).It was not until 2009 that another bomberman was realeased outside Japan and it was the one before Bomberman 94', our fellow friend, Bomberman93'.
+ Since then they didn't stop making remakes for the new generation of consoles for example on 2017 a bomberman was launched for [WiiU](https://ca.wikipedia.org/wiki/Wii_U). 
 
 ![Mega Bomb](https://upload.wikimedia.org/wikipedia/en/c/c7/Mega_Bomberman.jpg)
 
