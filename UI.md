@@ -1,12 +1,26 @@
 # Page Content
-- [Game workflow](#game-workflow)
-[TOC]
-***
+
+- [Game Workflow](#Game-Workflow)
+  * [Main menu](#Main-menu)
+  * [In-Game](#In-Game)
+- [Navigation map](#Navigation-map)
+- [HUD Analysis](#HUD-Analysis)
+  * [Main menu screen](#Main-menu-screen)
+  * [Area Selection screen](#Area-Selection-screen)
+  * [Stage Selection screen](#Stage-Selection-screen)
+  * [In-Game screen](#In-Game-screen)
+  * [Game Over screen](#Game-Over-screen)
+- [Assets](#Assets)
+ * [Menu](#Menu)
+ * [Area](#Area)
+ * [Stage](#Stage)
+ * [Miscellaneous](#Miscellaneous)
+ * [Game over](#Game-over)
 
 
 # Game Workflow
 
-## Start & main menu
+## Main menu 
 
 |   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/anim.gif)   | When the game starts, the player is received with an initial animation where the logo of Sega is showed. This video is a short introduction to the game's lore. |
 | ---- | ------------------------------------------------------------ |
@@ -14,7 +28,7 @@
 |      | If the player decides to enter on the first option (Normal Game), the player is moved to Area(level) selection screen. From this screen |
 |      | After selecting an area(level) the player is moved to the stage selection screen where the player can decide which stage wants to play. |
 
-## Game Screen
+## In-Game
 
 |      | Once the stage is selected the player is moved to the stage. From this point there are 2 possible screen where the player can be moved, apart from that, if the game is paused, this screen is updated with a PAUSE text on the top HUD. |
 | ---- | ------------------------------------------------------------ |
@@ -28,7 +42,7 @@
 
 # HUD Analysis
 
-## Main menu
+## Main menu screen
 
 On the main menu there is a list of option with the game modes, the title of the game and information of the producer.
 
@@ -48,13 +62,13 @@ The Stage screen already contains the hud of the in-game screen, it can be seen 
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectStage_Screenshot.bmp)
 
-## In Game
+## In-Game screen
 
 On the in-game screen there is the same hud on top that can be seen on the Stage selection screen. This hud has a timer on the left that represents the remaing time that the player has to complete the stage. On the timer's right there is a Core Mecha, those represents the things that the player needs to destroy for the level completion. Once one of this Core Mecha is destroyed, it will be represented with a cross on top. On the right side of the hud there is a lives counter and on the center of the screen a Score marker.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameImage.jpg)
 
-## Game Over
+## Game Over screen
 
 On this screen we can see bomberman hurted and telling the player the score. The player can decide between continue or end.
 If the player selects continue, an animation of bomberman showing strength is played
@@ -62,11 +76,12 @@ If the player selects continue, an animation of bomberman showing strength is pl
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)
 
 # Assets
-## Main menu screen
+
+## Menu 
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/MainMenu.png)
 
-## Area screen
+## Area
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Levels.png)
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Area.png)
@@ -79,15 +94,10 @@ If the player selects continue, an animation of bomberman showing strength is pl
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/BigMoney.png)
 
 
-## Misc
+## Miscellaneous
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Misc.png)
 
-## Game over screen
+## Game over
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/GameOver.png)
-
-
-
-
-***
