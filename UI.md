@@ -17,6 +17,7 @@
   * [Miscellaneous](#Miscellaneous)
   * [Game over](#Game-over)
 
+------
 
 # Game Workflow
 
@@ -36,9 +37,13 @@
 |   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)   | If instead of wining the player loses all the lives a screen with GAME OVER will be showed. From this screen the player can decide between restarting the stage or going back to the main menu by selecting END. |
 |   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectArea_Screenshot.bmp)   | If the player wins on the boss stage he is returned to the area selection screen.|
 
+------
+
 # Navigation map
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/WorkFlow.png)
+
+------
 
 # HUD Analysis
 
@@ -76,6 +81,8 @@ On this screen we can see bomberman hurted and telling the player the score. The
 If the player selects CONTINUE, an animation of bomberman showing strength is played. Otherwise, if END is selected the player is returned to the main menu screen
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)
+
+------
 
 # Assets
 
