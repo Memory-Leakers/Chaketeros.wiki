@@ -53,7 +53,7 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 # Player ![Bomberman](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomberman.png)
 
 - Can move around the map and place bombs.
-- The player can catch power-ups (if you have a [kick](#-item)))with the bomb.
+- The player can catch power-ups (if you have a [kick](#-item))) with the bomb.
 - The player has 3 lives.
 -  Fast move speed.
 
@@ -141,7 +141,7 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 |                            Sprite                            | Life | Score |       Speed       |                           Special                            |
 | :----------------------------------------------------------: | :--: | :---: | :---------------: | :----------------------------------------------------------: |
-| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   |       Fast        | -controls Bananacher.<br />-Saru run away from the player.<br />-the range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top -> Left/Right -> repeats it 2 tiles/down.<br />-add movement speed buffs to rabbits from time to time. |
+| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   |       Fast        | -controls Bananacher.<br />-Saru run away from the player.<br />-the range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top -> Left/Right -> repeats it 2 tiles/down.<br />-add movement speed buffs to Bananacher from time to time. |
 | ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher.png)<br />Bananacher |  8   |   0   | Medium (Variable) |           -if the monkey dies, Bananacha also dies           |
 
 
@@ -153,6 +153,8 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 ## -Stage 1
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
+
+In this stage have 2 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png), 2 x ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png) and  4 x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)
 
 ## -Stage 2
 
