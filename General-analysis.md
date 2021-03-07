@@ -22,13 +22,13 @@ Making a brief reminder of the past of maze-style videogames, this type of games
 ##  Similar Games
 Bomberman is a very unique saga and that's one of the main reasons of why is difficult to choose a game that resembles bomberman. Some people think that Hudson Soft was  influenced by [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man) and,i mean,if pacman wouldn't have succeeded, maze genre games hadn't been what they are.That's why i think pacman could be a similar gamebecause of a few features, However,the only games that are akin to bomberman are the ones from the same saga.
 
-* **Bomberman** is a action,maze-based videogame developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases). This game is the first game in the bomberman saga. The story of this game is about a robot who works in a underground bomb factory ,he had been put to work by evil forces. There's a rumor that says that if you escape the underground factory and make it to the surface you could become a human. 
+* **Bomberman** is a action,maze-based videogame developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases). This game is the first game in the bomberman saga. The story of this game is about a robot who works in a underground bomb factory ,he had been put to work by evil forces. In that Factory there's a rumor that if you escape the underground factory and make it to the surface you could become a human. 
 
 ![Bomberman](https://static.wikia.nocookie.net/bomberman/images/2/24/Bomberman_NES_US_Box.jpg/revision/latest?cb=20160604203540)
 
 _Front cover of Bomberman_
 
-* **Atomic Punk** is an action puzzle game developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases) the player gets to control Bomberman as well as his son called Atomic Punk. The story is about Atomica, Bomberman's world, has been invaded by thieves. And the only ones who can save Atomica are Atomic Punk and Bomberman.
+* **Atomic Punk** is an action puzzle game developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases) where the player gets to control Bomberman as well as his son called Atomic Punk. The story is about Atomica, Bomberman's world, has been invaded by thieves. And the only ones who can save Atomica are Atomic Punk and Bomberman.
 
 
 ![Atomic Punk](https://static.wikia.nocookie.net/bomberman/images/2/20/Bomber_Boy_Art.jpg/revision/latest?cb=20120701032902)
@@ -68,9 +68,9 @@ _Graphic processing unit Sega 315-5313_
 
 **Bomberman 94'**, also known as Mega Bomberman  was originally released for the PC-Engine on december 10 of 1993 in Japan ,developed by Hudson Soft, directed by Yoshiyuki Kawaguchi, designed by Shinichi Nakamoto and composed by [Jin Chikuma](https://en.wikipedia.org/wiki/Jun_Chikuma). 
 
-One year later was re-developed by [westone](https://en.wikipedia.org/wiki/Westone_Bit_Entertainment) and re-published by Sega as **Mega Bomberman** on the Sega Mega Drive, this new version had a few differences with the original for example,different music and more options on the multiplayer. 
+One year later was re-developed by [westone](https://en.wikipedia.org/wiki/Westone_Bit_Entertainment) and re-published by Sega as **Mega Bomberman** on the Sega Mega Drive, this new version had a few differences with the original like,different music and more options on the multiplayer. 
 A few years later, at 2006 The PC Engine Bomberman 94' was launched in japan through Wii's online shop.   
-On 2009 Bomberman 94' was released in japan on PS3,PSP.It wasn't Until 2009 that another bomberman was realeased outside Japan and it was the one before Bomberman 94', Bomberman93'.
+On 2009 Bomberman 94' was released in japan on PS3,PSP.It was not until 2009 that another bomberman was realeased outside Japan and it was the one before Bomberman 94', our fellow friend, Bomberman93'.
  Since then they didn't stop making remakes for the new generation of consoles for example on 2017 a bomberman was launched for WiiU. 
 
 ![Mega Bomb](https://upload.wikimedia.org/wikipedia/en/c/c7/Mega_Bomberman.jpg)
