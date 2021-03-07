@@ -111,7 +111,7 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 |                            Sprite                            |                 Hability                  |
 | :----------------------------------------------------------: | :---------------------------------------: |
 | ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |           randomly get a Louie            |
-| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br /><span style="color:blue">Blue</span> | can kick the bomb (can go over obstacles) |
+| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue | can kick the bomb (can go over obstacles) |
 | ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |                can sprint                 |
 | ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |                just dance                 |
 | ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          can jump over obstacles          |
@@ -158,7 +158,7 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 **Enviroument:**
 
-**Power-up:**
+**Power-up:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)
 
 ## -Stage 2
 
@@ -168,7 +168,7 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 **Enviroument:**
 
-**Power-up:**
+**Power-up:**  2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)
 
 ## -Stage 3
 
@@ -182,7 +182,7 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 **Enviroument:**
 
-**Power-up:**
+**Power-up:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)
 
 ### <u>Part2</u>
 
@@ -190,4 +190,4 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 **Enviroument:**
 
-**Power-up:**
+**Power-up: 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)**
