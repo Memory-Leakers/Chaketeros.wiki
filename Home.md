@@ -3,6 +3,7 @@
 ------
 # Logo
 ![Logo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/TeamLogo.png)
+
 ------
 
 # Mega Bomberman
