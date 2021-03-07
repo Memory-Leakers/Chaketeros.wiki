@@ -42,3 +42,5 @@ In the game, the player is placed on different stages where he must destroy two 
 * [UI](https://github.com/AdriaSeSa/Chaketeros/wiki/UI)
 * [Audio](https://github.com/AdriaSeSa/Chaketeros/wiki/Audio)
 * [Art](https://github.com/AdriaSeSa/Chaketeros/wiki/Art)
+
+------
