@@ -1,6 +1,7 @@
 # Page Content
 - [Genre](#Genre)
 - [Similar Games](#Similar-Games)
+    * [Bomberman](#Bomberman)
 - [Technical Profile](#Technical-Profile)
 - [History](#History)
 # Genre
