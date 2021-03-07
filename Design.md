@@ -27,6 +27,8 @@
 
 
 
+------
+
 # Objective
 
 To pass the level, the objectives next to the time counter need to be destroyed.
@@ -35,6 +37,8 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 
 
+------
+
 # Player
 
 ## Bomb
@@ -42,6 +46,8 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 
 
+
+------
 
 # Enviroument
 
@@ -59,6 +65,8 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 
 
+
+------
 
 # Power-Up
 
@@ -87,6 +95,8 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 
 
+------
+
 # Enemic
 
 ## Minions
@@ -112,14 +122,14 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 # Level
 
-## Level1
+## Level 1
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
 
-## Level2
+## Level 2
 
 ![lv2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv2.png)
 
-## Level3
+## Level 3
 
 ![lv3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv3.png)
