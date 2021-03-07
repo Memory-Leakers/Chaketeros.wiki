@@ -24,11 +24,9 @@
 
 # Detailed rules
 
--When the time runs out, the player dies immediately
-
--Once you have destroyed all the [Core mecha](#Enviroument), the enemies will die directly (without giving you points), and the flowers will become coins and you will have 15s to catch, if you manage to catch all the coins, it an early closure
-
--When the player’s lives use up, it should restart the level, and all the power ups getten will be lost
+- When the time runs out, the player dies immediately
+- Once you have destroyed all the [Core mecha](#Enviroument), the enemies will die directly (without giving you points), and the flowers will become coins and you will have 15s to catch, if you manage to catch all the coins, it an early closure
+- When the player’s lives use up, it should restart the level, and all the power ups getten will be lost
 
 ## -Objective
 
