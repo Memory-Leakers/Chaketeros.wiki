@@ -107,7 +107,7 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 
 |                            Sprite                            |                 Hability                  |
 | :----------------------------------------------------------: | :---------------------------------------: |
-| ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |           randomly get a Louie            |
+| ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |           Randomly gets a Louie            |
 | ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue | Can kick a bomb (wich can also go over obstacles) |
 | ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |                Can do a sprint                |
 | ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |                Just dances!                 |
@@ -133,14 +133,14 @@ All the enemies share a similar IA when it comes to random movement.
 | ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |                      -Random movement.                     |
 | ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |                      -Random movement.                       |
 | ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium | -Tries to catch the Bomberman with the shortest possible path.<br /> |
-| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover &<br /> Core Mecha |  1   |  500  | Medium | -random movement.<br />-when the robot dies, the Core Mecha falls to the ground.<br />-the player gets damaged if it falls in the same tile where the player is. |
+| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover &<br /> Core Mecha |  1   |  500  | Medium | -random movement.<br />-When the robot dies, the Core Mecha falls to the ground.<br />-The player gets damaged if it falls in the same tile where the player is. |
 
 ## Boss
 
 |                            Sprite                            | Life | Score |       Speed       |                           Special                            |
 | :----------------------------------------------------------: | :--: | :---: | :---------------: | :----------------------------------------------------------: |
-| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   |       Fast        | -controls Bananacher.<br />-Saru run away from the player.<br />-the range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top -> Left/Right -> repeats it 2 tiles/down.<br />-add movement speed buffs to Bananacher from time to time. |
-| ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher.png)<br />Bananacher |  8   |   0   | Medium (Variable) |           -if the monkey dies, Bananacha also dies           |
+| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   |       Fast        | -Controls Bananacher.<br />-Saru runs away from the player.<br />-The range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top -> Left/Right -> Repeats it 2 tiles/down.<br />-Adds movement speed buffs to Bananacher from time to time. |
+| ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher.png)<br />Bananacher |  8   |   0   | Medium (Variable) |           -If the monkey dies, Bananacha also dies           |
 
 
 
@@ -174,7 +174,7 @@ All the enemies share a similar IA when it comes to random movement.
 
 ## Stage 3
 
- The stage3 has 2 parts, the second part can be accessed when all Core Mecha are destroyed and the door on the map opens. The time left is kept but a new spawn point is placed on the second map
+Stage 3 has 2 parts, the second part can be accessed when all Core Mecha are destroyed and the door on the first map opens. The time left is kept but a new spawn point is placed on the second map
 
 ![lv3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv3.png)
 
