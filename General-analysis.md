@@ -12,6 +12,7 @@ _Mega Bomberman screenshot_
 
 
 Making a brief reminder of the past of maze-style videogames, this type of games began in 1959 with [Mouse in the Maze ](https://en.wikipedia.org/wiki/Early_history_of_video_games#Interactive_visual_games). This genre stood out in the earlies 80's after the realease of [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man), and many years after with the Bomberman saga.
+
 Nowadays bomberman is still in the market and i think that will be in the market everytime that a new generation of consoles go on sale.
 
 # Similar Games
