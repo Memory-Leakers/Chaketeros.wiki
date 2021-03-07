@@ -63,6 +63,8 @@ On this screen we can see bomberman hurted and telling the player the score. The
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StageSelectUI.png)
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Stages.png)
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StartText.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/BigMoney.png)
+
 
 ## Misc
 
