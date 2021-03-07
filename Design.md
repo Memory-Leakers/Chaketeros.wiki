@@ -105,17 +105,19 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 ------
 
-# Enemic
+# **Enemic**
+
+**Random movement:** each time it passes through a crossroads, it has the possibility of changing direction, each time it collides with a wall, it has the possibility of going backwards or changing direction.
 
 ## -Minions
 
-|                            Sprite                            | Life | Score | Speed  | Special |
-| :----------------------------------------------------------: | :--: | :---: | :----: | :-----: |
-| ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka |  1   |  100  | Medium |         |
-| ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |         |
-| ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |         |
-| ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium |         |
-| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover & Core Mecha |  1   |  500  | Medium |         |
+|                            Sprite                            | Life | Score | Speed  |                           Special                            |
+| :----------------------------------------------------------: | :--: | :---: | :----: | :----------------------------------------------------------: |
+| ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka |  1   |  100  | Medium | -random movement<br />-if the player approaches horizontally, he stays still |
+| ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |                       -random movement                       |
+| ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |                       -random movement                       |
+| ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium | -try to catch the Bomberman with the shortest possible path<br />- |
+| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover & Core Mecha |  1   |  500  | Medium |                                                              |
 
 ## -Boss
 
@@ -128,7 +130,7 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 ------
 
-# Level
+# **Level:** Mori Mori Forest
 
 ## -Level 1
 
