@@ -154,9 +154,11 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
 
-**Enemic:** ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png) ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
+**Tile:** 11 x 13
 
-**Enviroument:**
+**Enemic:** 2 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
+
+**Enviroument:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 4 x ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png); 26 x![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png); 2 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png); 
 
 **Power-up:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)
 
