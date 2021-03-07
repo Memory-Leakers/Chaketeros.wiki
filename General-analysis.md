@@ -39,7 +39,7 @@ _Front cover of Atomic Punk_
 
 ## Market Positioning 
 Mega Bomberman and Bomberman 94' were the start of High quality maze games, that requires a little bit of strategy. Hudson Soft with Bomberman 94' had achieved a great game that succeded in japan.
-However, It was with Westone and Sega the ones who had improved the sales and recognizition,internationalising the game.  
+However, It was with Westone and Sega the ones who had improved the sales and recognizition internationalising the game.  
 
 ------
 
