@@ -23,24 +23,40 @@
   * [Level2](#mions)
   * [Level3](#mions)
 
+
+
+
+
 # Objective
 
 To pass the level, the objectives next to the time counter need to be destroyed.
+
+
+
 
 
 # Player
 
 ## Bomb
 
+
+
+
+
 # Enviroument
 
 |                            Sprite                            | Destructible | Description                                                  |
 | :----------------------------------------------------------: | :----------: | :----------------------------------------------------------- |
-| ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      | -destroy all to pass the level<br />when destroyed will give you 800 points |
+| ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      | -destroy all to pass the level<br />-when destroyed will give you 800 points |
 | ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      | -positions are fixed in the level<br />-when destroyed will give you 100 points |
-| ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly.<br />-exist a probability to return a power up |
+| ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly<br />-exist a probability to return a power up |
 | ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      | -positions are fixed in the level                            |
 | ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      | -will give you 500 points                                    |
+| ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png) |     Yes      | -obtain the slate fragments to get to the next stage<br />automatically break when you destroy all Core mecha in the level |
+
+
+
+
 
 
 
@@ -67,6 +83,10 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 | ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          |
 | ![Yellow](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(yellow).png)<br />Yellow |          |
 
+
+
+
+
 # Enemic
 
 ## Minions
@@ -85,6 +105,10 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 | :----------------------------------------------------------: | :--: | :---: | :----: | :-----: |
 | ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   | Medium |         |
 | ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher.png)<br />Bananacher |  8   |   0   | Medium |         |
+
+
+
+
 
 # Level
 
