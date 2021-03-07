@@ -31,7 +31,7 @@ In order to complete the level, the player must destroy the number of [Core mech
 
 - When the time runs out, the player dies immediately
 
-- Once you have destroyed all the [Core mecha](#Environment) and the player has reached the [Glass Capsule](#environment), the enemies will die  (without giving you any points) and the [flowers](#Enviroument) will become [coins](#items). You will have 15 seconds to pick as many coins as you can. 
+- Once you have destroyed all the [Core mecha](#Environment) and the player has reached the [Glass Capsule](#environment), the enemies will die  (without giving you any points) and the [flowers](#Enviroument) will become [coins](#items), starting the [Extra Points Scenario](#extra-points). 
 
 - When the player’s lives run out, the stage will restart and all the power ups will be lost.
 
@@ -60,7 +60,8 @@ In order to complete the level, the player must destroy the number of [Core mech
 - If the explosion collides with another bomb, this one also explodes.
 - The initial range of the bomb explosion area is of 2 tiles.
 
-
+# Extra Points
+The Extra Points scenario is a 15 seconds long part of the level where the player can collect as many [coins](#items) as he can. This scenario appears at the end of every level, except the boss battle. The coins will appear on the location of the [yellow flowers](#environment). If there are none, the Extra Points scenario will not trigger, and the level will be completed. Either if the 15 seconds countdown is over or there are no coins left, the Extra Points scenario will finish.
 
 ------
 
