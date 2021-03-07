@@ -1,0 +1,1 @@
+None of the art or information showed in this wiki is of our property. Mega Bomberman and all of the content of this Wiki is property of Hudson Soft and Konami. This is a non-commercial project and everything showed here can be used for other non-commercial purposes.
