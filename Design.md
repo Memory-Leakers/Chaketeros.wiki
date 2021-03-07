@@ -12,9 +12,9 @@
    * [Minions](#-minions)
    * [Boss](#-boss)
 - [Level](#Level)
-  * [Level1](#-level-1)
-  * [Level2](#-level-2)
-  * [Level3](#-level-3)
+  * [Stage 1](#-stage-1)
+  * [Stage 2](#-stage-2)
+  * [Stage 3](#-stage-3)
 
 
 
@@ -143,16 +143,16 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 # Level: Mori Mori Forest
 
-## -Level 1
+## -Stage 1
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
 
-## -Level 2
+## -Stage 2
 
 ![lv2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv2.png)
 
-## -Level 3
+## -Stage 2
 
- The level 3 has 2 parts, the second part can be accessed when all Core Mecha are destroyed and the door on the map opens. The time left is kept but a new spawn point is placed on the second map
+ The stage3 has 2 parts, the second part can be accessed when all Core Mecha are destroyed and the door on the map opens. The time left is kept but a new spawn point is placed on the second map
 
 ![lv3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv3.png)
