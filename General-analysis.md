@@ -65,4 +65,6 @@ _Graphic processing unit Sega 315-5313_
 On 2009 Bomberman 94' was released in japan on PS3,PSP.It wasn't Until 2009 that another bomberman was realeased outside Japan and it was the one before Bomberman 94', Bomberman93'.
  Since then they didn't stop making remakes for the new generation of consoles for example on 2017 a bomberman was launched for WiiU. 
 
-![Mega Bomb](https://upload.wikimedia.org/wikipedia/en/c/c7/Mega_Bomberman.jpg) ![Bomb 94'](https://static.wikia.nocookie.net/bomberman/images/7/70/94specialversion.png/revision/latest?cb=20180316130455)
+![Mega Bomb](https://upload.wikimedia.org/wikipedia/en/c/c7/Mega_Bomberman.jpg)
+_Mega Bomberman Edition_ ![Bomb 94'](https://static.wikia.nocookie.net/bomberman/images/7/70/94specialversion.png/revision/latest?cb=20180316130455)
+_Bomberman 94'_
