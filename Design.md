@@ -133,7 +133,7 @@ All the enemies share a similar IA when it comes to random movement.
 | ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |                      -Random movement.                     |
 | ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |                      -Random movement.                       |
 | ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium | -Tries to catch the Bomberman with the shortest possible path.<br /> |
-| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover &<br /> Core Mecha |  1   |  500  | Medium | -random movement.<br />-When the robot dies, the Core Mecha falls to the ground.<br />-The player gets damaged if it falls in the same tile where the player is. |
+| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover &<br /> Core Mecha |  1   |  500  | Medium | -Random movement.<br />-When the robot dies, the Core Mecha falls to the ground.<br />-The player gets damaged if it falls in the same tile where the player is. |
 
 ## Boss
 
