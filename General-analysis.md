@@ -16,7 +16,6 @@ _Mega Bomberman screenshot_
 
 Making a brief reminder of the past of maze-style videogames, this type of games began in 1959 with [Mouse in the Maze ](https://en.wikipedia.org/wiki/Early_history_of_video_games#Interactive_visual_games). This genre stood out in the earlies 80's after the realease of [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man), and many years after with the Bomberman saga.
 
-Nowadays bomberman is still in the market and i think that will be in the market everytime that a new generation of consoles go on sale.
 
 ------
 
@@ -36,7 +35,11 @@ _Front cover of Bomberman_
 
 _Front cover of Atomic Punk_
 
-## Market Positioning: 
+------
+
+## Market Positioning 
+Mega Bomberman and Bomberman 94' were the start of High quality maze games, that requires a little bit of strategy. Hudson Soft with Bomberman 94' had achieved a great game that succeded in japan.
+However, It was with Westone and Sega the ones who had improved the sales and recognizition,internationalising the game.  
 
 ------
 
