@@ -11,11 +11,11 @@
   * [In-Game screen](#In-Game-screen)
   * [Game Over screen](#Game-Over-screen)
 - [Assets](#Assets)
- * [Menu](#Menu)
- * [Area](#Area)
- * [Stage](#Stage)
- * [Miscellaneous](#Miscellaneous)
- * [Game over](#Game-over)
+  * [Menu](#Menu)
+  * [Area](#Area)
+  * [Stage](#Stage)
+  * [Miscellaneous](#Miscellaneous)
+  * [Game over](#Game-over)
 
 
 # Game Workflow
