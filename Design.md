@@ -72,15 +72,17 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 # Power-Up
 
+Some power ups are preserved (even after the next level passes) until the player loses all lives.
+
 ## -Item
 
-|                            Sprite                            | Destructible |       Description        |
-| :----------------------------------------------------------: | :----------: | :----------------------: |
-| ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb |     Yes      |                          |
-| ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame |     Yes      |                          |
-| ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick |     Yes      |                          |
-| ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest |     Yes      |                          |
-| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      | will give you 500 points |
+|                            Sprite                            | Destructible |              Description               |
+| :----------------------------------------------------------: | :----------: | :------------------------------------: |
+| ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb |     Yes      |     player can place one more bomb     |
+| ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame |     Yes      | makes the range of the bombardment +1  |
+| ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick |     Yes      |    allows the player kick the Bomb     |
+| ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest |     Yes      | make player invincible for "X" seconds |
+| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      |        will give you 500 points        |
 
 
 
@@ -119,7 +121,7 @@ Louie is a good companion to the Bomberman, each one has a different ability and
 
 |                            Sprite                            | Life | Score | Speed  | Special |
 | :----------------------------------------------------------: | :--: | :---: | :----: | :-----: |
-| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   | Medium |         |
+| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru.png)<br />Saru |  4   |   0   |  Fast  |         |
 | ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher.png)<br />Bananacher |  8   |   0   | Medium |         |
 
 
