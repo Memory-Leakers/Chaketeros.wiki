@@ -59,7 +59,6 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 | ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly<br />-exist a probability to return a power up |
 | ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      | -positions are fixed in the level                            |
 | ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Bridge.png)<br />Bridge |      No      | -above a bridge you cannot put a bomb, neither will the bomb explode<br />-when someone passes over, the bridge will deform |
-| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      | -will give you 500 points                                    |
 | ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)<br />Glass Capsule |     Yes      | -obtain the slate fragments to get to the next stage<br />-automatically break when you destroy all Core mecha in the level |
 
 
@@ -74,12 +73,13 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 ## -Item
 
-|                            Sprite                            | Destructible | Description |
-| :----------------------------------------------------------: | :----------: | :---------: |
-| ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb |     Yes      |             |
-| ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame |     Yes      |             |
-| ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick |     Yes      |             |
-| ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest |     Yes      |             |
+|                            Sprite                            | Destructible |       Description        |
+| :----------------------------------------------------------: | :----------: | :----------------------: |
+| ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb |     Yes      |                          |
+| ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame |     Yes      |                          |
+| ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick |     Yes      |                          |
+| ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest |     Yes      |                          |
+| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      | will give you 500 points |
 
 
 
