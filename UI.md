@@ -30,23 +30,33 @@
 
 On the main menu there is a list of option with the game modes, the title of the game and information of the producer.
 
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/MainTitleScreen.jpg)
+
 ## Area Selection screen
 
 On this screen we can see the diverse areas that we can select to play represented as triangles. The character Bomberman is always on top of the area we have on selection, he moves around with a plane.
 
 The text on top shows the name of the area and its number. On the bottom there is a text that tells the player how to select the area.
 
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectArea_Screenshot.bmp)
+
 ## Stage selection screen
 
 The Stage screen already contains the hud of the in-game screen, it can be seen on top of the screen. There is a map that represents the diverses stages of the Area and a text that tells you which stage is selected or also if you have selected the exit option. The background of this text represents a leaf, when the stage is cleared this leaf becomes the siloueth of bomberman.
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectStage_Screenshot.bmp)
 
 ## In Game
 
 On the in-game screen there is the same hud on top that can be seen on the Stage selection screen. This hud has a timer on the left that represents the remaing time that the player has to complete the stage. On the timer's right there is a Core Mecha, those represents the things that the player needs to destroy for the level completion. Once one of this Core Mecha is destroyed, it will be represented with a cross on top. On the right side of the hud there is a lives counter and on the center of the screen a Score marker.
 
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameImage.jpg)
+
 ## Game Over
 
 On this screen we can see bomberman hurted and telling the player the score. The player can decide between continue or end.
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)
 
 # Assets
 ## Main menu screen
