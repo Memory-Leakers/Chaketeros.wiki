@@ -110,3 +110,5 @@ If the player selects CONTINUE, an animation of bomberman showing strength is pl
 ## Game over
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/GameOver.png)
+
+------
