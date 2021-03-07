@@ -4,7 +4,7 @@
    * [Objective](#-objective)  
 - [Player](#player)
    * [Bomb](#-bomb)  
-- [Enviroument](#enviroument)  
+- [Environment](#environment)  
 - [Power Up](#power-up)
    * [Item](#-item)
    * [Louies](#-louies)
