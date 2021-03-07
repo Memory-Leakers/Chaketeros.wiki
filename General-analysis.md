@@ -60,7 +60,7 @@ _Graphic processing unit Sega 315-5313_
 
 * **Resolution:** Sega mega drive used three types of resolutions 320x224px in [NTSC regions](https://en.wikipedia.org/wiki/NTSC)(North America), 320x240px in [PAL regions](https://en.wikipedia.org/wiki/PAL_region)(Most of Asia,Africa,Europe,South America,Oceania) not many games used that  resolution because they weren't able to make it work , that's one of the reasons, why games like Mega Bomberman were played at 256x224. The console provide a 512 color palette.
 
-* **FPS(FramesPerSecond):** Sega mega drive usually ran Mega Bomberman at 60fps.
+* **FPS(FramesPerSecond):**  most of the Sega mega drive's games were 60FPS.
 
 ------
 
