@@ -20,7 +20,7 @@ Making a brief reminder of the past of maze-style videogames, this type of games
 ------
 
 ##  Similar Games
-Bomberman is a very unique saga and that's one of the main reasons of why is difficult to choose a game that resembles bomberman. Some people think that Hudson Soft was  influenced by [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man) and i mean if pacman wouldn't have succeeded, maze genre games hadn't been what they are.That's why i think pacman could be a similar gamebecause of a few features, However,the only games that are akin to bomberman are the ones from the same saga.
+Bomberman is a very unique saga and that's one of the main reasons of why is difficult to choose a game that resembles bomberman. Some people think that Hudson Soft was  influenced by [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man) and,i mean,if pacman wouldn't have succeeded, maze genre games hadn't been what they are.That's why i think pacman could be a similar gamebecause of a few features, However,the only games that are akin to bomberman are the ones from the same saga.
 
 * **Bomberman** is a action,maze-based videogame developed by [Hudson soft](https://en.wikipedia.org/wiki/Hudson_Soft#Video_game_releases). This game is the first game in the bomberman saga. The story of this game is about a robot who works in a underground bomb factory ,he had been put to work by evil forces. There's a rumor that says that if you escape the underground factory and make it to the surface you could become a human. 
 
