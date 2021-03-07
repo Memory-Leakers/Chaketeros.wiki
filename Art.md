@@ -20,12 +20,67 @@ We have separated our sprites into five categories: Enemies sprites, Environment
 Here we have the boss's sprites separated form each character (monkey and banana) and all enemy sprites together into a spritesheet.
 
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Enemies.png) to see all enemies sprites.
+
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Banana.png) to see Bananacher (banana boss) sprites.
+
 [Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Enemies%20Sprites/Monkey.png) to see Saru (monkey boss) sprites.
 
 ## Environment Sprites
 On the environment sprites we have put together every sprite that is not part of the player nor the enemies, as obstacles, coins, bridges, etc...
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Environment%20Sprites/Bridge.png) to see the Bridge sprite.
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Environment%20Sprites/Coins.png) to see the coins sprite.
-# Level Art
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Environment%20Sprites/Bridge.png) to see the **bridge** sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Environment%20Sprites/Coins.png) to see the **coins** sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Environment%20Sprites/Fragments%20with%20machine.png) to see the **machine with fragments** sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Environment%20Sprites/Fragments%20without%20the%20machine.png) to see the **fragments** sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Environment%20Sprites/Red%20Flower.png) to see the **red flower** sprite.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Environment%20Sprites/Yellow%20Flower.png) to see the **yellow flower** sprite.
+
+## Player Sprites
+In the player Sprites folder we have all the player-related sprites, meaning every sprite the player controls. This includes Bomberman and Bomberman mounting on Louie (kangaroo), as well as the player's weapon; the bomb.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/BombermanSheet.png) to see **Bomberman's** sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/Bomb.png) to see the **bomb** sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/Kangaroo.png) to see the **mounted Bomberman** sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/Kangaroo.png) to see the **Louies** sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/Player%20Sprites/KangarooJump.png) to see the **jumping kangaroo** sprites.
+
+## PowerUps Sprites
+We have placed the powerups images and their destroying animation in this folder.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/Powerups.png) to see the **powerups**sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/PowerUps%20Sprites/ItemDestroyedSheet.png) to see the **destroying powerups** sprites.
+
+## UI Sprites
+We have put together all the UI-related sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/MainMenu.png) to see the **Main Menu** UI sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Area.png) to see the **Area Select** UI sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Levels.png) to see the **Levels** UI sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StageSelectUI.png) to see the **Stage Select** UI sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Stages.png) to see the **stages** UI sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/StartText.png) to see the **start stage** UI sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/InGameUI.png) to see the **In Game** UI sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/Misc.png) to see the **towers** UI sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/BigMoney.png) to see the **Pieces** UI sprites.
+
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/Sprites/UI%20Sprites/GameOver.png) to see the **Game Over** UI sprites.
+
+# Level Art 
