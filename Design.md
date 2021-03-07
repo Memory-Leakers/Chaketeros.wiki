@@ -1,23 +1,16 @@
 # Page Content
 
 - [Objective](#objective)
-
 - [Player](#player)
-  
-   * [Bomb](#bomb)
-  
-- [Enviroument](#enviroument)
-  
+   * [Bomb](#bomb)  
+- [Enviroument](#enviroument)  
 - [Power Up](#power-up)
    * [Item](#item)
    * [Louies](#louies)
-
 - [Enemic](#enemic)
    * [Minions](#mions)
    * [Boss](#Boss)
-
 - [Boss](#Boss)
-
 - [Level](#Level)
   * [Level1](#mions)
   * [Level2](#mions)
