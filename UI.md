@@ -33,7 +33,7 @@
 |   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameImage.jpg)   | Once the stage is selected the player is moved to the stage. From this point there are 2 possible screen where the player can be moved. Apart from that, if the game is paused, this screen is updated with a PAUSE text on the top HUD. |
 | ---- | ------------------------------------------------------------ |
 |   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectStage_Screenshot.bmp)   | If the player wins the game he will be returned to the stage selection screen. If the level completed is the boss level, the player will be moved back to the area(level) screen. |
-|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)   | If instead of wining the player loses all the lives a screen with GAME OVER will be showed. From this screen the player can decide between restarting the stage or going back to the stage selection screen. |
+|   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)   | If instead of wining the player loses all the lives a screen with GAME OVER will be showed. From this screen the player can decide between restarting the stage or goin back to the main menu by selecting END. |
 |   ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectArea_Screenshot.bmp)   | If the player wins on the boss stage he is returned to the area screen.|
 
 # Navigation map
@@ -44,13 +44,13 @@
 
 ## Main menu screen
 
-On the main menu there is a list of option with the game modes, the title of the game and information of the producer.
+On the main menu there is a list of option with the game modes, the title of the game and information of the producer. 
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/MainTitleScreen.jpg)
 
 ## Area Selection screen
 
-On this screen we can see the diverse areas that we can select to play represented as triangles. The character Bomberman is always on top of the area we have on selection, he moves around with a plane.
+On this screen we can see the diverse areas that we can choose to play represented as triangles. The character Bomberman is always on top of the area we have on selection, he moves around with a plane.
 
 The text on top shows the name of the area and its number. On the bottom there is a text that tells the player how to select the area.
 
@@ -58,20 +58,20 @@ The text on top shows the name of the area and its number. On the bottom there i
 
 ## Stage selection screen
 
-The Stage screen already contains the hud of the in-game screen, it can be seen on top of the screen. There is a map that represents the diverses stages of the Area and a text that tells you which stage is selected or also if you have selected the exit option. The background of this text represents a leaf, when the stage is cleared this leaf becomes the siloueth of bomberman.
+The Stage screen already contains the hud of the in-game screen, it can be seen on top of the screen. There is a map that represents the diverses stages of the Area and a text that tells you which stage is selected or also if you have selected the exit option. The background of this text represents a leaf, when the stage is cleared this leaf becomes the silhouette of bomberman.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/SelectStage_Screenshot.bmp)
 
 ## In-Game screen
 
-On the in-game screen there is the same hud on top that can be seen on the Stage selection screen. This hud has a timer on the left that represents the remaing time that the player has to complete the stage. On the timer's right there is a Core Mecha, those represents the things that the player needs to destroy for the level completion. Once one of this Core Mecha is destroyed, it will be represented with a cross on top. On the right side of the hud there is a lives counter and on the center of the screen a Score marker.
+On the in-game screen there is the same hud on top that can be seen on the Stage selection screen. This hud has a timer on the left that represents the remaing time that the player has to complete the stage. On the timer's right there is a Core Mecha, those represents the Core Mecha that the player needs to destroy for the level completicion, Once one of this Core Mecha is destroyed, it will be represented with a cross on top. On the right side of the hud there is a lives counter and on the center of the screen a score marker.
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameImage.jpg)
 
 ## Game Over screen
 
 On this screen we can see bomberman hurted and telling the player the score. The player can decide between continue or end.
-If the player selects continue, an animation of bomberman showing strength is played
+If the player selects CONTINUE, an animation of bomberman showing strength is played. Otherwise, if END is selected the player is returned to the main menu screen
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameOver_Screenshot.bmp)
 
