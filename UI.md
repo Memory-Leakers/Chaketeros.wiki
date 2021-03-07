@@ -1,6 +1,8 @@
 # Page Content
 
 [TOC]
+***
+
 
 # Game Workflow
 
@@ -87,3 +89,5 @@ If the player selects continue, an animation of bomberman showing strength is pl
 
 
 
+
+***
