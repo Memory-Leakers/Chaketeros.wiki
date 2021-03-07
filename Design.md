@@ -34,13 +34,13 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 # Enviroument
 
-|                            Sprite                            | Destructible |                         Description                          |
-| :----------------------------------------------------------: | :----------: | :----------------------------------------------------------: |
+|                            Sprite                            | Destructible | Description                                                  |
+| :----------------------------------------------------------: | :----------: | :----------------------------------------------------------- |
 | ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      | -destroy all to pass the level<br />when destroyed will give you 800 points |
 | ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      | -positions are fixed in the level<br />-when destroyed will give you 100 points |
 | ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly.<br />-exist a probability to return a power up |
-| ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      |              -positions are fixed in the level               |
-| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      |                  -will give you 500 points                   |
+| ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      | -positions are fixed in the level                            |
+| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      | -will give you 500 points                                    |
 
 
 
