@@ -10,7 +10,6 @@
 - [Enemic](#enemic)
    * [Minions](#mions)
    * [Boss](#Boss)
-- [Boss](#Boss)
 - [Level](#Level)
   * [Level1](#mions)
   * [Level2](#mions)
@@ -51,7 +50,7 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 | ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly<br />-exist a probability to return a power up |
 | ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      | -positions are fixed in the level                            |
 | ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      | -will give you 500 points                                    |
-| ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png) |     Yes      | -obtain the slate fragments to get to the next stage<br />automatically break when you destroy all Core mecha in the level |
+| ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png) |     Yes      | -obtain the slate fragments to get to the next stage<br />-automatically break when you destroy all Core mecha in the level |
 
 
 
