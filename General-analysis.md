@@ -17,7 +17,6 @@ _Mega Bomberman screenshot_
 Making a brief reminder of the past of maze-style videogames, this type of games began in 1959 with [Mouse in the Maze ](https://en.wikipedia.org/wiki/Early_history_of_video_games#Interactive_visual_games). This genre stood out in the earlies 80's after the realease of [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man), and many years after with the Bomberman saga.
 
 
-------
 
 ##  Similar Games
 Bomberman is a very unique saga and that's one of the main reasons of why is difficult to choose a game that resembles bomberman. Some people think that Hudson Soft was  influenced by [Namco's Pacman](https://en.wikipedia.org/wiki/Pac-Man) and,i mean,if pacman wouldn't have succeeded, maze genre games hadn't been what they are.That's why i think pacman could be a similar gamebecause of a few features, However,the only games that are akin to bomberman are the ones from the same saga.
@@ -35,7 +34,6 @@ _Front cover of Bomberman_
 
 _Front cover of Atomic Punk_
 
-------
 
 ## Market Positioning 
 Mega Bomberman and Bomberman 94' were the start of High quality maze games, that requires a little bit of strategy. Hudson Soft with Bomberman 94' had achieved a great game that succeded in japan.
