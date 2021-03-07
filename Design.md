@@ -1,7 +1,7 @@
 # Page Content
 
-- [Detailed rules](#detailed-rules)
-   * [Objective](#-objective)  
+- [Objective](#objective)
+   * [Detailed Rules](#detailed-rules)  
 - [Player](#player)
    * [Bomb](#-bomb)  
 - [Environment](#environment)  
@@ -22,31 +22,26 @@
 
 ------
 
-# Detailed rules
-
-- When the time runs out, the player dies immediately
-
-- Once you have destroyed all the [Core mecha](#Environment), the enemies will die directly (without giving you points), and the [flowers](#Enviroument) will become coins and you will have 15s to catch, if you manage to catch all the coins, it an early closure
-
-- When the player’s lives use up, it should restart the level, and all the power ups getten will be lost
-
-- Once you have passed the stage, even if you play again, Core mecha will no longer appear, you can pass the stage.
-
-- Everytime a stage is complete the emblem is placed inside the platform on the center of the stage screen [*(Figura: Art.Level Art.Stage Art.Stage Select room)*](https://github.com/AdriaSeSa/Chaketeros/wiki/Art#stage-select-room)
-
-- If the player has used all the lives, the player has to restart the stage and lose all the acquired power-ups
-
-- If the player dies on the Boss stage and restarts the level, the player is brought directly to the Boss
-
-  
-
-## -Objective
+# -Objective
 
 In order to complete the level, the player must destroy the number of [Core mechas](#Environment) indicated on the UI. To do this, the player will have to break through obstacles using his bomb. Once the Core Mechas are destroyed, the player has to go to the [Glass Capsule](#environment) to complete the level.
 
 
+## Detailed rules
 
+- When the time runs out, the player dies immediately
 
+- Once you have destroyed all the [Core mecha](#Environment) and the player has reached the [Glass Capsule](#environment), the enemies will die  (without giving you any points) and the [flowers](#Enviroument) will become coins. You will have 15 seconds to pick as many coins as you can. 
+
+- When the player’s lives run out, the stage will restart and all the power ups will be lost.
+
+- Once you have passed a stage, even if you play again, Core mecha will no longer appear.
+
+- Everytime a stage is complete a piece of the emblem is placed inside the platform on the center of the Select Stage screen [*Select Stage Screen*](https://github.com/AdriaSeSa/Chaketeros/wiki/Art#stage-select-room)
+
+- If the player dies on the Boss stage it will be returned to the beginning of the fight.
+
+  
 
 ------
 
@@ -58,7 +53,7 @@ In order to complete the level, the player must destroy the number of [Core mech
 - The player has 3 lives.
 - Fast moving speed.
 
-## -Bomb 
+## Bomb 
 ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomb.png)
 
 - The bombs explode after 3 seconds.
@@ -94,7 +89,7 @@ Can be destroyed by a bomb explosion.
 
 Some power-ups are kept between stages until the player loses or runs out of lives.
 
-## -Item
+## Item
 
 |                            Sprite                            | Destructible |              Description               |
 | :----------------------------------------------------------: | :----------: | :------------------------------------: |
@@ -106,7 +101,7 @@ Some power-ups are kept between stages until the player loses or runs out of liv
 
 
 
-## -Louie
+## Louie
 
 Louie is a good kangaroo companion for the Bomberman, each one has a different ability and protects the player from one attack.
 
@@ -129,7 +124,7 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 
 **Random movement:** each time it passes through a crossroads, it has the possibility of changing direction, each time it collides with a wall, it has the possibility of going backwards or changing direction.
 
-## -Minions
+## Minions
 
 |                            Sprite                            | Life | Score | Speed  |                           Special                            |
 | :----------------------------------------------------------: | :--: | :---: | :----: | :----------------------------------------------------------: |
@@ -139,7 +134,7 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 | ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium | -try to catch the Bomberman with the shortest possible path.<br /> |
 | ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover &<br /> Core Mecha |  1   |  500  | Medium | -random movement.<br />-when the robot dies, the Core Mecha falls to the ground.<br />-the player gets damaged if it falls in the same tile where the player is. |
 
-## -Boss
+## Boss
 
 |                            Sprite                            | Life | Score |       Speed       |                           Special                            |
 | :----------------------------------------------------------: | :--: | :---: | :---------------: | :----------------------------------------------------------: |
@@ -152,7 +147,7 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 
 # Level: Mori Mori Forest
 
-## -Stage 1
+## Stage 1
 
 ![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
 
@@ -164,7 +159,7 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 
 **Power-ups:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)
 
-## -Stage 2
+## Stage 2
 
 ![lv2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv2.png)
 
@@ -176,7 +171,7 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 
 **Power-ups:**  2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)
 
-## -Stage 3
+## Stage 3
 
  The stage3 has 2 parts, the second part can be accessed when all Core Mecha are destroyed and the door on the map opens. The time left is kept but a new spawn point is placed on the second map
 
