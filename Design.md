@@ -25,8 +25,9 @@
 # Detailed rules
 
 - When the time runs out, the player dies immediately
-- Once you have destroyed all the [Core mecha](#Enviroument), the enemies will die directly (without giving you points), and the flowers will become coins and you will have 15s to catch, if you manage to catch all the coins, it an early closure
+- Once you have destroyed all the [Core mecha](#Enviroument), the enemies will die directly (without giving you points), and the [flowers](#Enviroument) will become coins and you will have 15s to catch, if you manage to catch all the coins, it an early closure
 - When the player’s lives use up, it should restart the level, and all the power ups getten will be lost
+- Once you have passed the stage, even if you play again, Core mecha will no longer appear, you can pass the stage.
 
 ## -Objective
 
@@ -85,14 +86,16 @@ To pass the level, the objectives next to the time counter need to be destroyed.
 
 ## -Louie
 
-|                            Sprite                            | Hability |
-| :----------------------------------------------------------: | :------: |
-| ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |          |
-| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue |          |
-| ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |          |
-| ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |          |
-| ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          |
-| ![Yellow](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(yellow).png)<br />Yellow |          |
+Louie is a good companion to the Bomberman, each one has a different ability and protects him from an attack.
+
+|                            Sprite                            |                 Hability                  |
+| :----------------------------------------------------------: | :---------------------------------------: |
+| ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |           Randomly get a Louie            |
+| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue | Can kick the bomb (can go over obstacles) |
+| ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |                Can sprint                 |
+| ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |                Just dance                 |
+| ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          Can jump over obstacles          |
+| ![Yellow](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(yellow).png)<br />Yellow |           Can kick soft blocks            |
 
 
 
