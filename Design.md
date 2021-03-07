@@ -1,20 +1,20 @@
 # Page Content
 
 - [Detailed rules](#detailed rules)
-   * [Objective](#objective)  
-- [Player](#player)
-   * [Bomb](#bomb)  
+   * [Objective](##objective)  
+- [Player](##player)
+   * [Bomb](##bomb)  
 - [Enviroument](#enviroument)  
-- [Power Up](#power-up)
-   * [Item](#item)
-   * [Louies](#louies)
+- [Power Up](##power-up)
+   * [Item](##item)
+   * [Louies](##louies)
 - [Enemic](#enemic)
-   * [Minions](#mions)
-   * [Boss](#Boss)
+   * [Minions](##mions)
+   * [Boss](##Boss)
 - [Level](#Level)
-  * [Level1](#mions)
-  * [Level2](#mions)
-  * [Level3](#mions)
+  * [Level1](##mions)
+  * [Level2](##mions)
+  * [Level3](##mions)
 
 
 
