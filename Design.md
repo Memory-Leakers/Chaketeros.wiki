@@ -211,7 +211,7 @@ Stage 3 has 2 parts, the second part can be accessed when all Core Mecha are des
 * B button: Activates Louie's skill (kangaroo)
 * C button: Place a bomb or Select Option
 * Start: Pause Game
-
+_The A button has no use_
 
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/controller.jpg)
