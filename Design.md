@@ -205,7 +205,7 @@ Stage 3 has 2 parts, the second part can be accessed when all Core Mecha are des
 
 ------
 
-## Controller layout
+# Controller layout
 
 * Controller's Pad : for player movement.
 * B button: Activates Louie's skill (kangaroo).
