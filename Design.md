@@ -207,11 +207,12 @@ Stage 3 has 2 parts, the second part can be accessed when all Core Mecha are des
 
 ## Controller layout
 
-* Controller's Pad : for player movement
-* B button: Activates Louie's skill (kangaroo)
-* C button: Place a bomb or Select Option
-* Start: Pause Game
-_The A button has no use_
+* Controller's Pad : for player movement.
+* B button: Activates Louie's skill (kangaroo).
+* C button: Place a bomb or Select Option.
+* Start: Pause Game.
+
+_The A button has no use._
 
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/controller.jpg)
