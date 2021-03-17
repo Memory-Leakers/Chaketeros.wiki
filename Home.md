@@ -3,6 +3,9 @@
 ------
 # Logo
 ![Logo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/TeamLogo.png)
+------
+# Team Photo
+![Team_Photo](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/TeamPhoto.png)
 
 ------
 
