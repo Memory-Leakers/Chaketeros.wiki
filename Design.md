@@ -204,3 +204,14 @@ Stage 3 has 2 parts, the second part can be accessed when all Core Mecha are des
 **Power-ups:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)
 
 ------
+
+## Controller layout
+
+* Controller's Pad : for player movement
+* B button: Activates Louie's skill (kangaroo)
+* C button: Place a bomb or Select Option
+* Start: Pause Game
+
+
+
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/controller.jpg)
