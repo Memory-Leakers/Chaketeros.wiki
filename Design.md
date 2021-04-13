@@ -48,7 +48,7 @@ In order to complete the level, the player must destroy the number of [Core mech
 ------
 
 # Player 
-![Bomberman](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomberman.png)
+![Bomberman](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Player/Bomberman.png)
 
 - Can move around the map and place bombs.
 - The player can catch power-ups (if you have a [kick](#-item)) with the bomb.
@@ -56,7 +56,7 @@ In order to complete the level, the player must destroy the number of [Core mech
 - Fast moving speed.
 
 ## Bomb 
-![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Player/Bomb.png)
+![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Player/Bomb.png)
 
 - The bombs explode after 3 seconds.
 - If the explosion collides with another bomb, this one also explodes.
@@ -74,12 +74,12 @@ The Extra Points scenario is a 15 seconds long part of the level where the playe
 
 |                            Sprite                            | Destructible |                         Description                          |
 | :----------------------------------------------------------: | :----------: | :----------------------------------------------------------: |
-| ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      | -Destroy all of them to pass the level.<br />-When destroyed it will give 800 points. |
-| ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      | -Positions are fixed in the level.<br />-When destroyed it will give 100 points. |
-| ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly.<br />-exist a probability to return a power up. |
-| ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      |              -Positions are fixed in the level.              |
-| ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Bridge.png)<br />Bridge |      No      | -Bombs can't affect bridges nor can be placed on them.<br />-When someone passes over, either player or enemy, the bridge will deform. |
-| ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)<br />Glass Capsule |     Yes      | -Obtain the slate fragment to get to the next stage.<br />-Automatically breaks when you destroy all the Core mecha in the level. |
+| ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png)<br />Core mecha |     Yes      | -Destroy all of them to pass the level.<br />-When destroyed it will give 800 points. |
+| ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png)<br />Red flower |     Yes      | -Positions are fixed in the level.<br />-When destroyed it will give 100 points. |
+| ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png)<br />Yellow flower |     Yes      | -appears randomly.<br />-exist a probability to return a power up. |
+| ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Stone.png)<br />Stone |      No      |              -Positions are fixed in the level.              |
+| ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Bridge.png)<br />Bridge |      No      | -Bombs can't affect bridges nor can be placed on them.<br />-When someone passes over, either player or enemy, the bridge will deform. |
+| ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)<br />Glass Capsule |     Yes      | -Obtain the slate fragment to get to the next stage.<br />-Automatically breaks when you destroy all the Core mecha in the level. |
 
 
 
@@ -99,11 +99,11 @@ Some power-ups are kept between stages until the player loses or runs out of liv
 
 |                            Sprite                            | Destructible |              Description               |
 | :----------------------------------------------------------: | :----------: | :------------------------------------: |
-| ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb |     Yes      |     Allows the player to place one more bomb     |
-| ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame |     Yes      | Augments the explosion tiles by 1  |
-| ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick |     Yes      |    Allows the player to kick Bombs     |
-| ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest |     Yes      | Makes the player invincible to any damage for a short amount of time |
-| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      |        Gives 500 points       |
+| ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png)<br />Bomb |     Yes      |     Allows the player to place one more bomb     |
+| ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png)<br />Flame |     Yes      | Augments the explosion tiles by 1  |
+| ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)<br />Kick |     Yes      |    Allows the player to kick Bombs     |
+| ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)<br />Vest |     Yes      | Makes the player invincible to any damage for a short amount of time |
+| ![Coins](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Coins.png)<br />Coins |     Yes      |        Gives 500 points       |
 
 
 
@@ -113,12 +113,12 @@ Louie is a good kangaroo companion for the Bomberman, each one has a different a
 
 |                            Sprite                            |                 Hability                  |
 | :----------------------------------------------------------: | :---------------------------------------: |
-| ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |           Randomly gets a Louie            |
-| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue | Can kick a bomb (which can also go over obstacles) |
-| ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |                Can do a sprint                |
-| ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |                Just dances!                 |
-| ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          Can jump over obstacles          |
-| ![Yellow](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(yellow).png)<br />Yellow |           Can kick soft blocks            |
+| ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)<br />Egg |           Randomly gets a Louie            |
+| ![Blue](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(blue).png)<br />Blue | Can kick a bomb (which can also go over obstacles) |
+| ![Green](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(green).png)<br />Green |                Can do a sprint                |
+| ![Pink](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(pink).png)<br />Pink |                Just dances!                 |
+| ![Purple](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(purple).png)<br />Purple |          Can jump over obstacles          |
+| ![Yellow](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Louies/Louie%20(yellow).png)<br />Yellow |           Can kick soft blocks            |
 
 
 
@@ -135,18 +135,18 @@ All the enemies share a similar IA when it comes to random movement.
 
 |                            Sprite                            | Life | Score | Speed  |                           Special                            |
 | :----------------------------------------------------------: | :--: | :---: | :----: | :----------------------------------------------------------: |
-| ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka |  1   |  100  | Medium | -Random movement.<br />-If the player approaches two tiles horizontally, he stays still. |
-| ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |                      -Random movement.                     |
-| ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |                      -Random movement.                       |
-| ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium | -Tries to catch the Bomberman with the shortest possible path.<br /> |
-| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover &<br /> Core Mecha |  1   |  500  | Medium | -Random movement.<br />-When the robot dies, the Core Mecha falls to the ground.<br />-The player gets damaged if it falls in the same tile where the player is. |
+| ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Pokapoka.png)<br />Pokapoka |  1   |  100  | Medium | -Random movement.<br />-If the player approaches two tiles horizontally, he stays still. |
+| ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Snail.png)<br />Snail |  1   |  100  |  Slow  |                      -Random movement.                     |
+| ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Mouse.png)<br />Mouse |  1   |  200  |  Fast  |                      -Random movement.                       |
+| ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)<br />Mover |  1   |  400  | Medium | -Tries to catch the Bomberman with the shortest possible path.<br /> |
+| ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)<br />Mover &<br /> Core Mecha |  1   |  500  | Medium | -Random movement.<br />-When the robot dies, the Core Mecha falls to the ground.<br />-The player gets damaged if it falls in the same tile where the player is. |
 
 ## Boss
 
 |                            Sprite                            | Life | Score |       Speed       |                           Special                            |
 | :----------------------------------------------------------: | :--: | :---: | :---------------: | :----------------------------------------------------------: |
-| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Saru1.png)<br />Saru |  4   |   0   |       Fast        | -Controls Bananacher.<br />-Saru runs away from the player.<br />-The range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top -> Left/Right -> Repeats it 2 tiles/down.<br />-Adds movement speed buffs to Bananacher from time to time. |
-| ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Bananacher1.png)<br />Bananacher |  8   |   0   | Medium (Variable) |           -If the monkey dies, Bananacha also dies           |
+| ![Saru](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Saru1.png)<br />Saru |  4   |   0   |       Fast        | -Controls Bananacher.<br />-Saru runs away from the player.<br />-The range of player detection is of 2 tiles, if the banana dies, the range becomes 1 tile.<br />-Saru runs away to the opposite direction besides the player, EXCEPT if the player comes from the top, the monkey will take a route towards the player. Top -> Left/Right -> Repeats it 2 tiles/down.<br />-Adds movement speed buffs to Bananacher from time to time. |
+| ![Bananacher](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Bananacher1.png)<br />Bananacher |  8   |   0   | Medium (Variable) |           -If the monkey dies, Bananacha also dies           |
 
 
 
@@ -156,53 +156,53 @@ All the enemies share a similar IA when it comes to random movement.
 
 ## Stage 1
 
-![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv1.png)
+![lv1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/levels/lv1.png)
 
 **Tile:** 11 x 13
 
-**Enemies:** 2 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
+**Enemies:** 2 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
 
-**Environment:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 4 x ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png); 26 x![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png); 2 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png); 1 x ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)
+**Environment:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 4 x ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png); 26 x![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Stone.png); 2 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png); 1 x ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)
 
-**Power-ups:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)
+**Power-ups:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)
 
 ## Stage 2
 
-![lv2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv2.png)
+![lv2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/levels/lv2.png)
 
 **Tile:** 11 x 29
 
-**Enemies:** 2 x ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png); 1 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png); 1 x ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)
+**Enemies:** 2 x ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Snail.png); 1 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Mouse.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png); 1 x ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)
 
-**Environment:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 1 x ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png); 55 x ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png); 1 x ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Bridge.png); 3 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png); 1 x ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)
+**Environment:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 1 x ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png); 55 x ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Stone.png); 1 x ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Bridge.png); 3 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png); 1 x ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png)
 
-**Power-ups:**  2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)
+**Power-ups:**  2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Kick](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Pie.png)
 
 ## Stage 3
 
 Stage 3 has 2 parts, the second part can be accessed when all Core Mecha are destroyed and the door on the first map opens. The time left is kept but a new spawn point is placed on the second map
 
-![lv3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/levels/lv3.png)
+![lv3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/levels/lv3.png)
 
 ### <u>Part 1</u>
 
 **Tile:** 11 x 13
 
-**Enemies:** 2 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
+**Enemies:** 2 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
 
-**Environment:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 1 x ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png); 26 x ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png); 2 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png);
+**Environment:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 1 x ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png); 26 x ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Stone.png); 2 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png);
 
-**Power-ups:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)
+**Power-ups:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Vest](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Ropa.png)
 
 ### <u>Part2</u>
 
 **Tile:** 11 x 13
 
-**Enemies:** 1 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); 1 x ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Snail.png); 2 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png) ;1 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png); 1 x ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)
+**Enemies:** 1 x ![Pokapoka](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Pokapoka.png); 1 x ![Snail](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Snail.png); 2 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Mouse.png) ;1 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png); 1 x ![Mover & Core Mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Mover%26CoreMechanism%20.png)
 
-**Environment:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 11 x ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Stone.png); 1 x ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Bridge.png), 2 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png); 1 x ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png);
+**Environment:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 11 x ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Stone.png); 1 x ![Bridge](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Bridge.png), 2 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png); 1 x ![Glass Capsule](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Glass%20Capsule.png);
 
-**Power-ups:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)
+**Power-ups:** 2 x ![Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Bomba.png); 2 x ![Flame](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Items/Fire.png); 1 x ![Egg](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/PowerUp/Louies/Egg.png)
 
 ------
 
@@ -216,4 +216,4 @@ Stage 3 has 2 parts, the second part can be accessed when all Core Mecha are des
 _The A button has no use._
 
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/controller.jpg)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/controller.jpg)
