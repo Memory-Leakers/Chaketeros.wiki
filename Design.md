@@ -188,7 +188,7 @@ Stage 3 has 2 parts, the second part can be accessed when all Core Mecha are des
 
 **Tile:** 11 x 13
 
-**Enemies:** 2 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Images/WikiImages/GameDesign/Enemy/Mouse.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
+**Enemies:** 2 x ![Mouse](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Mouse.png); 2 x  ![Mover](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enemy/Core%20Mecha%20Walker(Mover).png)
 
 **Environment:** ? x ![Yellow flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Yellow%20Flower.png); 1 x ![Red flower](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Red%20Flower.png); 26 x ![Stone](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Stone.png); 2 x ![Core mecha](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Enviroument/Core_Mecha.png);
 
