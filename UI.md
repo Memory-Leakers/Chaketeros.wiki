@@ -88,27 +88,27 @@ If the player selects CONTINUE, an animation of bomberman showing strength is pl
 
 ## Menu 
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI%20Sprites/MainMenu.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/MainMenu.png)
 
 ## Area
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI%20Sprites/Levels.png)
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI%20Sprites/Area.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_prites/Levels.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/Area.png)
 
 ## Stage
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI%20Sprites/StageSelectUI.png)
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI%20Sprites/Stages.png)
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI%20Sprites/StartText.png)
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI%20Sprites/BigMoney.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/StageSelectUI.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/Stages.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/StartText.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/BigMoney.png)
 
 
 ## Miscellaneous
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI%20Sprites/Misc.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/Misc.png)
 
 ## Game over
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI%20Sprites/GameOver.png)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/GameOver.png)
 
 ------
