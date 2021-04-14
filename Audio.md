@@ -99,7 +99,7 @@ These are special sounds that appear on specific scenarios. They are not self-ex
 
 
 ## Boss Battle Sounds
-Click [here](https://github.com/AdriaSeSa/Chaketeros/tree/main/Audio/SFX/Boss_Battle_Sounds) to see the entire Boss Battle Sounds folder.
+Click [here](https://github.com/AdriaSeSa/Chaketeros/tree/main/Game/Assets/Audio/SFX/Boss_Battle_Sounds) to see the entire Boss Battle Sounds folder.
 
 This scenario includes the _Step_ sound from the ***Select Area Sounds*** folder.
 * [Box Falling](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Boss_Battle_Sounds/BB_BoxDroppingSound.wav)
