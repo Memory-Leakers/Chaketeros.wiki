@@ -32,12 +32,12 @@ Notice you can't preview the files, therefore you must download them to listen.
 Click [here](https://github.com/AdriaSeSa/Chaketeros/tree/main/Game/Assets/Audio/SFX) to see the entire SFX folder.
 
 ## General Sounds
-Click [here](https://github.com/AdriaSeSa/Chaketeros/tree/main/Audio/SFX/General_Sounds) to see the entire General Sounds folder.
+Click [here](https://github.com/AdriaSeSa/Chaketeros/tree/main/Game/Assets/Audio/SFX/General_Sounds) to see the entire General Sounds folder.
 
 * [Change Option](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/General_Sounds/MM_ChangeOptionSound.wav)
-* [Select Option](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/General_Sounds/MM_SelectSound.wav)
-* [Pause Game](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/General_Sounds/G_PauseGame.wav)
-* [Continue Game](https://github.com/AdriaSeSa/Chaketeros/blob/main/Audio/SFX/General_Sounds/G_ExitPause.wav)
+* [Select Option](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/General_Sounds/MM_SelectSound.wav)
+* [Pause Game](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/General_Sounds/G_PauseGame.wav)
+* [Continue Game](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/General_Sounds/G_ExitPause.wav)
 
 ## Intro Sounds
 * [Intro Sounds](https://github.com/AdriaSeSa/Chaketeros/tree/main/Game/Assets/Audio/SFX/Intro_Sounds)
