@@ -13,7 +13,7 @@
 # Game Music
 
 Here's the [folder](https://github.com/AdriaSeSa/Chaketeros/tree/main/Game/Assets/Audio/Music) with all the game music.
-Notice you can't preview the files, therefor you must download them to listen.
+Notice you can't preview the files, therefore you must download them to listen.
 
 | *Level*   | *Music*  | *Screenshot* |
 | --------- | -------- | ------------ |
