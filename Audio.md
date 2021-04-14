@@ -49,7 +49,7 @@ Both **Select Area** and **Select Stage** include the _Change Option_ and _Selec
 ### Select Area Sounds
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/SelectArea_Screenshot.bmp)
-* [SpaceShip](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Select_Area_Sounds/SA_SpaceShipEnterSound.wav)
+* [SpaceShip](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Menu_Sounds/Select_Area_Sounds/SA_SpaceShipEnterSound.wav)
 * [World Completed](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Select_Area_Sounds/SA_WorldCompleteSound.wav)
 
 ### [Select Stage](https://github.com/AdriaSeSa/Chaketeros/wiki/Art#stage-select-room) Sounds
