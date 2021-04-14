@@ -50,13 +50,13 @@ Both **Select Area** and **Select Stage** include the _Change Option_ and _Selec
 
 ![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/SelectArea_Screenshot.bmp)
 * [SpaceShip](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Menu_Sounds/Select_Area_Sounds/SA_SpaceShipEnterSound.wav)
-* [World Completed](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Select_Area_Sounds/SA_WorldCompleteSound.wav)
+* [World Completed](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Menu_Sounds/Select_Area_Sounds/SA_WorldCompleteSound.wav)
 
 ### [Select Stage](https://github.com/AdriaSeSa/Chaketeros/wiki/Art#stage-select-room) Sounds
 
 
-* [Put Piece](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Select_Stage_Sounds/SL_PutPieceSound.wav)
-* [Step](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Select_Stage_Sounds/SL_StepSound.wav) _A step sound that appears whenever Bomberman steps on this room (including when the boss is defeated)_
+* [Put Piece](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Menu_Sounds/Select_Stage_Sounds/SL_PutPieceSound.wav)
+* [Step](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/Menu_Sounds/Select_Stage_Sounds/SL_StepSound.wav) _A step sound that appears whenever Bomberman steps on this room (including when the boss is defeated)_
 
 ## In Game Sounds
 Click [here](https://github.com/AdriaSeSa/Chaketeros/tree/main/Game/Assets/Audio/SFX/In-Game_Sounds) to see the entire In Game Sounds folder.
