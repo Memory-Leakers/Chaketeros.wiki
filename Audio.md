@@ -68,7 +68,7 @@ Stage 1, 2 and 3 share the same SFX with only a few exceptions. The sounds liste
 * [Game Over](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/In_Game_Sounds/Basic_Sounds/G_GameOverSound.wav)
 * [Level Complete](https://github.com/AdriaSeSa/Chaketeros/blob/Game/Assets/main/Audio/SFX/In_Game_Sounds/Basic_Sounds/G_LevelCompleteSound.wav)
 * [Put Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/In_Game_Sounds/Basic_Sounds/G_PutBombSound.wav)
-* [Explode Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/Game/Assets/main/Audio/SFX/In_Game_Sounds/Basic_Sounds/G_ExplosionSound.wav)
+* [Explode Bomb](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/main/Audio/SFX/In_Game_Sounds/Basic_Sounds/G_ExplosionSound.wav)
 
 ### Objects and PowerUps Sounds
 * [Pick PowerUp](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Audio/SFX/In_Game_Sounds/Objects_and_PowerUps_Sounds/G_PickPowerUpSound.wav)
