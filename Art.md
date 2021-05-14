@@ -22,13 +22,13 @@ As a Bomberman series game, Mega Bomberman uses a cartoon-like art style to crea
 
 
 ## Concept art
-![concept1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/concept1.jpg)
+![concept1](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/WikiImages/concept1.jpg)
 ***
-![concept2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/concept2.jpg)
+![concept2](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/WikiImages/concept2.jpg)
 ***
-![concept3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/concept3.jpg)
+![concept3](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/WikiImages/concept3.jpg)
 ***
-![concept4](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/concept4.jpg)
+![concept4](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/WikiImages/concept4.jpg)
 ***
 
 ------
@@ -39,69 +39,69 @@ We have separated our sprites into five categories: Enemies sprites, Environment
 ## Enemies Sprites
 Here we have the boss's sprites separated form each character (monkey and banana) and all enemy sprites together into a spritesheet.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Enemies_Sprites/Enemies.png) to see **all enemies** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Enemies_Sprites/Enemies.png) to see **all enemies** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Enemies_Sprites/Banana.png) to see **Bananacher** (banana boss) sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Enemies_Sprites/Banana.png) to see **Bananacher** (banana boss) sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Enemies_Sprites/Monkey.png) to see **Saru** (monkey boss) sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Enemies_Sprites/Monkey.png) to see **Saru** (monkey boss) sprites.
 
 ## Environment Sprites
 On the environment sprites we have put together every sprite that is not part of the player nor the enemies, as obstacles, coins, bridges, etc...
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Environment_Sprites/Bridge.png) to see the **bridge** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Environment_Sprites/Bridge.png) to see the **bridge** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Environment_Sprites/Coins.png) to see the **coins** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Environment_Sprites/Coins.png) to see the **coins** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Environment_Sprites/Fragments_with_machine.png) to see the **machine with fragments** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Environment_Sprites/Fragments_with_machine.png) to see the **machine with fragments** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Environment_Sprites/Fragments_without_the_machine.png) to see the **fragments** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Environment_Sprites/Fragments_without_the_machine.png) to see the **fragments** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Environment_Sprites/Red_Flower.png) to see the **red flower** sprite.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Environment_Sprites/Red_Flower.png) to see the **red flower** sprite.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Environment_Sprites/Yellow_Flower.png) to see the **yellow flower** sprite.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Environment_Sprites/Yellow_Flower.png) to see the **yellow flower** sprite.
 
 ## Player Sprites
 In the player Sprites folder we have all the player-related sprites, meaning every sprite the player controls. This includes Bomberman and Bomberman mounting on Louie (kangaroo), as well as the player's weapon; the bomb.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Player_Sprites/BombermanSheet.png) to see **Bomberman's** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Player_Sprites/BombermanSheet.png) to see **Bomberman's** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Player_Sprites/Bomb.png) to see the **bomb** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Player_Sprites/Bomb.png) to see the **bomb** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Player_Sprites/Kangaroo.png) to see the **mounted Bomberman** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Player_Sprites/Kangaroo.png) to see the **mounted Bomberman** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/GameDesign/Player/Louies.png) to see the **Louies** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/WikiImages/GameDesign/Player/Louies.png) to see the **Louies** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/Player_Sprites/KangarooJump.png) to see the **jumping kangaroo** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/Player_Sprites/KangarooJump.png) to see the **jumping kangaroo** sprites.
 
 ## PowerUps Sprites
 We have placed the powerups images and their destroying animation in this folder.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/PowerUps_Sprites/Powerups.png) to see the **powerups** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/PowerUps_Sprites/Powerups.png) to see the **powerups** sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/PowerUps_Sprites/ItemDestroyedSheet.png) to see the **destroying powerups** sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/PowerUps_Sprites/ItemDestroyedSheet.png) to see the **destroying powerups** sprites.
 
 ## UI Sprites
 We have put together all the UI-related sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/MainMenu.png) to see the **Main Menu** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/MainMenu.png) to see the **Main Menu** UI sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/Area.png) to see the **Area Select** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/Area.png) to see the **Area Select** UI sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/Levels.png) to see the **Levels** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/Levels.png) to see the **Levels** UI sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/StageSelectUI.png) to see the **Stage Select** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/StageSelectUI.png) to see the **Stage Select** UI sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/Stages.png) to see the **stages** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/Stages.png) to see the **stages** UI sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/StartText.png) to see the **start stage** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/StartText.png) to see the **start stage** UI sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/InGameUI.png) to see the **In Game** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/InGameUI.png) to see the **In Game** UI sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/Misc.png) to see the **towers** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/Misc.png) to see the **towers** UI sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/BigMoney.png) to see the **Pieces** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/BigMoney.png) to see the **Pieces** UI sprites.
 
-[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/Sprites/UI_Sprites/GameOver.png) to see the **Game Over** UI sprites.
+[Click here](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/Sprites/UI_Sprites/GameOver.png) to see the **Game Over** UI sprites.
 
 ------
 
@@ -116,23 +116,23 @@ Here's an example of what the stages look like. There are no differences between
 
 
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/levelScreenshot.bmp)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/WikiImages/levelScreenshot.bmp)
 
 _Wooden bridge on Stage 2_
 
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/stage3bridge.bmp)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/WikiImages/stage3bridge.bmp)
 
 _Wooden bridge on Stage 3_
 
 ## **Stage Select room**
 In the Stage Select room we have a greenish stone room surrounded by white greek columns. In this room we can see how much pieces of the emblem we have collected.
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/selectStageroom.bmp)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/WikiImages/selectStageroom.bmp)
 
 ## **Boss Battle room**
 The boss room is the same as the stage select, but five rows of red and white boxes appear. The three pieces collected during the stages form an emblem on the middle of the room.
 
-![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/Assets/Images/WikiImages/bossRoom.bmp)
+![](https://github.com/AdriaSeSa/Chaketeros/blob/main/Game/MegaBomberman/Assets/Images/WikiImages/bossRoom.bmp)
 
 ------
